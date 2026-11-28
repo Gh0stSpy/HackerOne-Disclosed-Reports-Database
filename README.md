@@ -16,8 +16,8 @@ publicly disclosed finding.
 | Reports with full write-ups | **406** |
 | With a published bounty | 34 |
 | Total published bounties | **$64,237** |
-| Last updated | 2026-11-28 07:57 UTC |
-| Last pull | 2026-11-28T07:57:01+00:00 |
+| Last updated | 2026-11-28 20:13 UTC |
+| Last pull | 2026-11-28T20:13:07+00:00 |
 
 ## Browse
 
