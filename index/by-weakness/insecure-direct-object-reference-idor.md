@@ -9,7 +9,7 @@
 | 3 | [3467641](../../reports/3467641.md) | Unauthenticated access to private files on app.fizzy.do via Active Storage URLs leads to i | Basecamp | Low | $100 | 73 |
 | 4 | [3869124](../../reports/3869124.md) | **Unauthenticated IDOR allows modification of payment customer billing information** | Weblate | High | — | 73 |
 | 5 | [3689633](../../reports/3689633.md) | Hidden/restricted tags can be mutated through synonym ID paths without per-tag authorizati | Discourse | Medium | — | 31 |
-| 6 | [4191937](../../reports/4191937.md) | IDOR: private ████████ post comments can be read and written by any authenticated user | Essity | High | — | 27 |
+| 6 | [4191937](../../reports/4191937.md) | IDOR: private ████████ post comments can be read and written by any authenticated user | Essity | High | — | 29 |
 | 7 | [3259610](../../reports/3259610.md) | Unauthenticated Users Can Access Other Users’ Bug Report Attachments via Broken Access Con | U.S. Dept Of Defense | High | — | 25 |
 
 ---
