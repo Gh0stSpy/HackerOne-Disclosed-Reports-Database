@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **407** |
+| Reports with full write-ups | **409** |
 | With a published bounty | 34 |
 | Total published bounties | **$64,237** |
-| Last updated | 2026-11-30 08:35 UTC |
-| Last pull | 2026-11-30T08:35:51+00:00 |
+| Last updated | 2026-12-01 02:23 UTC |
+| Last pull | 2026-12-01T02:23:47+00:00 |
 
 ## Browse
 
@@ -38,7 +38,7 @@ publicly disclosed finding.
 | Information Disclosure | 21 |
 | Improper Authentication - Generic | 17 |
 | Business Logic Errors | 14 |
-| Use After Free | 12 |
+| Use After Free | 13 |
 | Improper Certificate Validation | 11 |
 | Cross-site Scripting (XSS) - Stored | 10 |
 | SQL Injection | 10 |

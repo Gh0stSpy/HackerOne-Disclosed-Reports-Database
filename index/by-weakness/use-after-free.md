@@ -1,6 +1,6 @@
 # By weakness: Use After Free
 
-**12 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**13 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -10,12 +10,13 @@
 | 4 | [3771144](../../reports/3771144.md) | Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB  | MariaDB | — | — | 12 |
 | 5 | [4030333](../../reports/4030333.md) | CVE-2026-92392: HTTP/2 upload Use-After-Free | curl | High | — | 9 |
 | 6 | [3915935](../../reports/3915935.md) | Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation | MariaDB | High | — | 6 |
-| 7 | [3749204](../../reports/3749204.md) | CVE-2026-9080: UAF after pause in socket callback | curl | Low | — | 3 |
-| 8 | [3754343](../../reports/3754343.md) | CVE-2026-9546: sending old referer | curl | Low | — | 3 |
-| 9 | [4116527](../../reports/4116527.md) | CVE-2026-111878: OpenSSL provider UAF on TLS shutdown | curl | Low | — | 2 |
-| 10 | [4102061](../../reports/4102061.md) | CVE-2026-111480: pause UAF from within callback | curl | Low | — | 1 |
-| 11 | [4122239](../../reports/4122239.md) | CVE-2026-111952: OpenSSL provider use-after-free again | curl | Medium | — | 1 |
-| 12 | [4123190](../../reports/4123190.md) | CVE-2026-111954: upload reader failed redirect UAF | curl | Low | — | 1 |
+| 7 | [4237284](../../reports/4237284.md) | CVE-2026-125702: failed redirect another protocol upload UAF | curl | Medium | — | 6 |
+| 8 | [3749204](../../reports/3749204.md) | CVE-2026-9080: UAF after pause in socket callback | curl | Low | — | 3 |
+| 9 | [3754343](../../reports/3754343.md) | CVE-2026-9546: sending old referer | curl | Low | — | 3 |
+| 10 | [4116527](../../reports/4116527.md) | CVE-2026-111878: OpenSSL provider UAF on TLS shutdown | curl | Low | — | 2 |
+| 11 | [4102061](../../reports/4102061.md) | CVE-2026-111480: pause UAF from within callback | curl | Low | — | 1 |
+| 12 | [4122239](../../reports/4122239.md) | CVE-2026-111952: OpenSSL provider use-after-free again | curl | Medium | — | 1 |
+| 13 | [4123190](../../reports/4123190.md) | CVE-2026-111954: upload reader failed redirect UAF | curl | Low | — | 1 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

@@ -2,12 +2,12 @@
 
 | By program | Reports | Published bounties |
 |:--|--:|--:|
-| [curl](curl.md) | 76 | — |
+| [curl](curl.md) | 77 | — |
 | [U.S. Dept Of Defense](u-s-dept-of-defense.md) | 47 | — |
 | [MariaDB](mariadb.md) | 45 | — |
 | [Nextcloud](nextcloud.md) | 31 | $1,400 |
 | [Monero](monero.md) | 25 | — |
-| [Essity](essity.md) | 22 | — |
+| [Essity](essity.md) | 23 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
 | [Weblate](weblate.md) | 19 | — |
 | [WordPress](wordpress.md) | 19 | — |
