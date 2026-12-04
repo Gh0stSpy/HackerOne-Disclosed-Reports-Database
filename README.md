@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **410** |
-| With a published bounty | 34 |
-| Total published bounties | **$64,237** |
-| Last updated | 2026-12-03 07:39 UTC |
-| Last pull | 2026-12-03T07:39:00+00:00 |
+| Reports with full write-ups | **418** |
+| With a published bounty | 33 |
+| Total published bounties | **$64,037** |
+| Last updated | 2026-12-04 07:59 UTC |
+| Last pull | 2026-12-04T07:59:29+00:00 |
 
 ## Browse
 
@@ -35,12 +35,12 @@ publicly disclosed finding.
 | Improper Access Control - Generic | 39 |
 | Cross-site Scripting (XSS) - Reflected | 32 |
 | Uncontrolled Resource Consumption | 22 |
-| Information Disclosure | 21 |
+| Information Disclosure | 22 |
 | Improper Authentication - Generic | 17 |
-| Business Logic Errors | 14 |
+| Business Logic Errors | 15 |
 | Use After Free | 13 |
+| Cross-site Scripting (XSS) - Stored | 11 |
 | Improper Certificate Validation | 11 |
-| Cross-site Scripting (XSS) - Stored | 10 |
 | SQL Injection | 10 |
 
 ## Highest published bounties

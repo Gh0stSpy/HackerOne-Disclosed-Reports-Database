@@ -5,12 +5,12 @@
 | [Improper Access Control - Generic](improper-access-control-generic.md) | 39 | $550 |
 | [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 32 | $1,600 |
 | [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 22 | $11,124 |
-| [Information Disclosure](information-disclosure.md) | 21 | — |
+| [Information Disclosure](information-disclosure.md) | 22 | — |
 | [Improper Authentication - Generic](improper-authentication-generic.md) | 17 | — |
-| [Business Logic Errors](business-logic-errors.md) | 14 | $500 |
+| [Business Logic Errors](business-logic-errors.md) | 15 | $500 |
 | [Use After Free](use-after-free.md) | 13 | — |
+| [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 11 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
-| [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 10 | $337 |
 | [SQL Injection](sql-injection.md) | 10 | — |
 | [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 9 | $500 |
 | [Code Injection](code-injection.md) | 8 | $21,000 |
@@ -19,16 +19,16 @@
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 7 | $800 |
 | [Stack Overflow](stack-overflow.md) | 6 | — |
 | [Authentication Bypass by Primary Weakness](authentication-bypass-by-primary-weakness.md) | 6 | — |
+| [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 5 | $3,100 |
 | [Improper Input Validation](improper-input-validation.md) | 5 | $500 |
 | [OS Command Injection](os-command-injection.md) | 5 | — |
 | [Cross-site Scripting (XSS) - DOM](cross-site-scripting-xss-dom.md) | 5 | — |
 | [Open Redirect](open-redirect.md) | 5 | — |
 | [Buffer Over-read](buffer-over-read.md) | 5 | — |
-| [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 4 | $3,100 |
 | [Privilege Escalation](privilege-escalation.md) | 4 | — |
 | [Violation of Secure Design Principles](violation-of-secure-design-principles.md) | 4 | — |
 | [Privacy Violation](privacy-violation.md) | 3 | $250 |
-| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 3 | $650 |
+| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 3 | $450 |
 | [Missing Required Cryptographic Step](missing-required-cryptographic-step.md) | 3 | — |
 | [HTTP Request Smuggling](http-request-smuggling.md) | 3 | — |
 | [Resource Injection](resource-injection.md) | 3 | — |
@@ -38,10 +38,12 @@
 | [Misconfiguration](misconfiguration.md) | 2 | — |
 | [Insufficient Logging](insufficient-logging.md) | 2 | — |
 | [Incorrect Permission Assignment for Critical Resource](incorrect-permission-assignment-for-critical-resource.md) | 2 | — |
+| [Incorrect Authorization](incorrect-authorization.md) | 2 | — |
 | [CRLF Injection](crlf-injection.md) | 2 | — |
 | [Information Exposure Through Debug Information](information-exposure-through-debug-information.md) | 2 | — |
 | [Cleartext Transmission of Sensitive Information](cleartext-transmission-of-sensitive-information.md) | 2 | — |
 | [Information Exposure Through Directory Listing](information-exposure-through-directory-listing.md) | 2 | — |
+| [Missing Authorization](missing-authorization.md) | 2 | — |
 | [Improper Validation of Certificate with Host Mismatch](improper-validation-of-certificate-with-host-mismatch.md) | 2 | — |
 | [Authentication Bypass by Capture-replay](authentication-bypass-by-capture-replay.md) | 1 | $2,000 |
 | [Access Control Check Implemented After Asset is Accessed](access-control-check-implemented-after-asset-is-accessed.md) | 1 | $1,026 |
@@ -55,7 +57,6 @@
 | [Insecure Default Initialization of Resource](insecure-default-initialization-of-resource.md) | 1 | — |
 | [NULL Pointer Dereference](null-pointer-dereference.md) | 1 | — |
 | [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
-| [Incorrect Authorization](incorrect-authorization.md) | 1 | — |
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
 | [LLM09:2025 Misinformation](llm09-2025-misinformation.md) | 1 | — |
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
@@ -64,8 +65,8 @@
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |
 | [Buffer Under-read](buffer-under-read.md) | 1 | — |
-| [Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](improper-neutralization-of-directives-in-dynamically-evaluated-code-eval-injection.md) | 1 | — |
 | [XSS Targeting HTML Attributes](xss-targeting-html-attributes.md) | 1 | — |
+| [Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](improper-neutralization-of-directives-in-dynamically-evaluated-code-eval-injection.md) | 1 | — |
 | [Integer Underflow](integer-underflow.md) | 1 | — |
 | [Information Exposure Through an Error Message](information-exposure-through-an-error-message.md) | 1 | — |
 | [Use of Hard-coded Credentials](use-of-hard-coded-credentials.md) | 1 | — |
@@ -74,7 +75,7 @@
 | [Use of Externally-Controlled Format String](use-of-externally-controlled-format-string.md) | 1 | — |
 | [Improper Privilege Management](improper-privilege-management.md) | 1 | — |
 | [Incorrect Calculation of Buffer Size](incorrect-calculation-of-buffer-size.md) | 1 | — |
-| [Missing Authorization](missing-authorization.md) | 1 | — |
+| [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Cleartext Storage of Sensitive Information](cleartext-storage-of-sensitive-information.md) | 1 | — |
 | [Memory Corruption - Generic](memory-corruption-generic.md) | 1 | — |
 | [Allocation of Resources Without Limits or Throttling](allocation-of-resources-without-limits-or-throttling.md) | 1 | — |

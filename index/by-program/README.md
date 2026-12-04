@@ -6,20 +6,20 @@
 | [U.S. Dept Of Defense](u-s-dept-of-defense.md) | 47 | — |
 | [MariaDB](mariadb.md) | 45 | — |
 | [Nextcloud](nextcloud.md) | 31 | $1,400 |
-| [Monero](monero.md) | 25 | — |
-| [Essity](essity.md) | 23 | — |
+| [Monero](monero.md) | 26 | — |
+| [Essity](essity.md) | 26 | — |
 | [Weblate](weblate.md) | 20 | — |
+| [WordPress](wordpress.md) | 20 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
-| [WordPress](wordpress.md) | 19 | — |
 | [Basecamp](basecamp.md) | 13 | $437 |
-| [HackerOne](hackerone.md) | 6 | $19,900 |
+| [HackerOne](hackerone.md) | 6 | $19,700 |
 | [Mozilla](mozilla.md) | 6 | $14,500 |
 | [PortSwigger Web Security](portswigger-web-security.md) | 6 | $7,400 |
 | [Rocket.Chat](rocket-chat.md) | 5 | — |
 | [Ruby on Rails](ruby-on-rails.md) | 5 | — |
+| [Node.js](node-js.md) | 5 | — |
 | [Discourse](discourse.md) | 4 | $1,024 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
-| [Node.js](node-js.md) | 4 | — |
 | [DuckDuckGo](duckduckgo.md) | 3 | $500 |
 | [CoinMate.io](coinmate-io.md) | 3 | $100 |
 | [Tor](tor.md) | 3 | $100 |
@@ -35,6 +35,7 @@
 | [Brave Software](brave-software.md) | 2 | — |
 | [RubyGems](rubygems.md) | 2 | — |
 | [Myndr](myndr.md) | 2 | — |
+| [Solidus](solidus.md) | 2 | — |
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
 | [Vercel](vercel.md) | 1 | $1,026 |

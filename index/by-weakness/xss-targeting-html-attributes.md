@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [3761455](../../reports/3761455.md) | Stord HTML Injection in Contact Form | Essity | Medium | — | 15 |
+| 1 | [3761455](../../reports/3761455.md) | Stord HTML Injection in Contact Form | Essity | Medium | — | 17 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
