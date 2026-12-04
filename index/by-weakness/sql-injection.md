@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [4216475](../../reports/4216475.md) | error based SQL injection on ████████ | Essity | Critical | — | 88 |
+| 1 | [4216475](../../reports/4216475.md) | error based SQL injection on ████████ | Essity | Critical | — | 90 |
 | 2 | [3778282](../../reports/3778282.md) | Critical SQL Injection WDM API (████████) | Essity | Critical | — | 40 |
 | 3 | [3849007](../../reports/3849007.md) | MariaDB CLI Utility Issues | MariaDB | — | — | 27 |
 | 4 | [3873072](../../reports/3873072.md) | Unauthenticated SQL Injection via REST Batch Route Confusion ████████ | Essity | Critical | — | 14 |
