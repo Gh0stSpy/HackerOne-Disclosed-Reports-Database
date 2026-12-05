@@ -1,6 +1,6 @@
 # By weakness: Improper Access Control - Generic
 
-**40 reports** · published bounties $550 *(most programs don't publish an amount, so this undercounts)*
+**42 reports** · published bounties $550 *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -28,7 +28,7 @@
 | 22 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
 | 23 | [3871816](../../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordC | WordPress | High | — | 30 |
 | 24 | [3938927](../../reports/3938927.md) | An organization admin can create an attacker-controlled organization owner via the gem tra | RubyGems | High | — | 29 |
-| 25 | [3801107](../../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPres | WordPress | Critical | — | 24 |
+| 25 | [3801107](../../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPres | WordPress | Critical | — | 25 |
 | 26 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | WordPress | Medium | — | 23 |
 | 27 | [3930102](../../reports/3930102.md) | CORS Misconfiguration / Broken Access Control | Myndr | — | — | 22 |
 | 28 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | WordPress | Low | — | 21 |
@@ -40,10 +40,12 @@
 | 34 | [3836021](../../reports/3836021.md) | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and w | MariaDB | High | — | 14 |
 | 35 | [4059370](../../reports/4059370.md) | Mass assignment in chat.sendMessage allows unprivileged users to forge message state: pers | Rocket.Chat | Medium | — | 14 |
 | 36 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Weblate | Medium | — | 12 |
-| 37 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 9 |
-| 38 | [2954381](../../reports/2954381.md) | ASBS Analytics Dashboard | U.S. Dept Of Defense | Medium | — | 5 |
-| 39 | [3576972](../../reports/3576972.md) | Theme Access passwords could read staff-member PII through the Admin API | Shopify | Low | — | 4 |
-| 40 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 4 |
+| 37 | [3576972](../../reports/3576972.md) | Theme Access passwords could read staff-member PII through the Admin API | Shopify | Low | — | 10 |
+| 38 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 9 |
+| 39 | [2954381](../../reports/2954381.md) | ASBS Analytics Dashboard | U.S. Dept Of Defense | Medium | — | 5 |
+| 40 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | WordPress | High | — | 5 |
+| 41 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 5 |
+| 42 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 4 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

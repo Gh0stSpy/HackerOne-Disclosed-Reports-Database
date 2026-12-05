@@ -5,11 +5,11 @@
 | [curl](curl.md) | 77 | — |
 | [U.S. Dept Of Defense](u-s-dept-of-defense.md) | 47 | — |
 | [MariaDB](mariadb.md) | 46 | — |
-| [Nextcloud](nextcloud.md) | 31 | $1,400 |
+| [Nextcloud](nextcloud.md) | 35 | $1,400 |
 | [Monero](monero.md) | 26 | — |
 | [Essity](essity.md) | 26 | — |
+| [WordPress](wordpress.md) | 21 | — |
 | [Weblate](weblate.md) | 20 | — |
-| [WordPress](wordpress.md) | 20 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
 | [Basecamp](basecamp.md) | 13 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |
