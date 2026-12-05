@@ -20,13 +20,13 @@
 | [Node.js](node-js.md) | 5 | — |
 | [Discourse](discourse.md) | 4 | $1,024 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
+| [Shopify](shopify.md) | 3 | $4,700 |
 | [DuckDuckGo](duckduckgo.md) | 3 | $500 |
 | [CoinMate.io](coinmate-io.md) | 3 | $100 |
 | [Tor](tor.md) | 3 | $100 |
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
 | [Django](django.md) | 3 | — |
 | [phpBB](phpbb.md) | 3 | — |
-| [Shopify](shopify.md) | 2 | $4,700 |
 | [pixiv](pixiv.md) | 2 | $700 |
 | [Liberapay](liberapay.md) | 2 | $100 |
 | [Khan Academy](khan-academy.md) | 2 | — |
