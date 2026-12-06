@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [3894647](../../reports/3894647.md) | Tokenless GET request releases held private messages and applies mailbox rules | phpBB | Medium | — | 10 |
+| 1 | [3894647](../../reports/3894647.md) | Tokenless GET request releases held private messages and applies mailbox rules | phpBB | Medium | — | 12 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

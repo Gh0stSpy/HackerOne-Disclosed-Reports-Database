@@ -32,13 +32,13 @@
 | 26 | [3506873](../../reports/3506873.md) | Shared smart albums in the Photos app can expose files outside the album owner's configure | Improper Access Control - Generic | Medium | — | 16 |
 | 27 | [3303283](../../reports/3303283.md) | Unauthenticated blind SSRF in Circles signature verification bypasses Nextcloud local-addr | Server-Side Request Forgery (SSRF) | Medium | — | 15 |
 | 28 | [3636758](../../reports/3636758.md) | Cross-room signaling injection enabling unauthorized force-mute | Improper Authentication - Generic | Low | — | 12 |
-| 29 | [3772818](../../reports/3772818.md) | Code injection allows unprivileged local attacker to execute arbitrary code in Nextcloud's | Code Injection | Low | — | 11 |
-| 30 | [3943436](../../reports/3943436.md) | Unauthenticated attacker can book appointments at arbitrary times, including outside avail | Business Logic Errors | Low | — | 10 |
-| 31 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Improper Access Control - Generic | Low | — | 9 |
-| 32 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Improper Access Control - Generic | Medium | — | 6 |
-| 33 | [4045198](../../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a local account id with user enum | Privacy Violation | Medium | — | 5 |
-| 34 | [4047639](../../reports/4047639.md) | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/ | Insecure Direct Object Reference (IDOR) | High | — | 5 |
-| 35 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 3 |
+| 29 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Improper Access Control - Generic | Medium | — | 12 |
+| 30 | [3772818](../../reports/3772818.md) | Code injection allows unprivileged local attacker to execute arbitrary code in Nextcloud's | Code Injection | Low | — | 11 |
+| 31 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 11 |
+| 32 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Improper Access Control - Generic | Low | — | 10 |
+| 33 | [3943436](../../reports/3943436.md) | Unauthenticated attacker can book appointments at arbitrary times, including outside avail | Business Logic Errors | Low | — | 10 |
+| 34 | [4045198](../../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a local account id with user enum | Privacy Violation | Medium | — | 10 |
+| 35 | [4047639](../../reports/4047639.md) | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/ | Insecure Direct Object Reference (IDOR) | High | — | 10 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

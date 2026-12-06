@@ -27,6 +27,7 @@
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
 | [Django](django.md) | 3 | — |
 | [phpBB](phpbb.md) | 3 | — |
+| [Vercel](vercel.md) | 2 | $5,126 |
 | [pixiv](pixiv.md) | 2 | $700 |
 | [Liberapay](liberapay.md) | 2 | $100 |
 | [Khan Academy](khan-academy.md) | 2 | — |
@@ -38,7 +39,6 @@
 | [Solidus](solidus.md) | 2 | — |
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
-| [Vercel](vercel.md) | 1 | $1,026 |
 | [MetaMask](metamask.md) | 1 | $350 |
 | [LinkedIn](linkedin.md) | 1 | — |
 | [Sony](sony.md) | 1 | — |

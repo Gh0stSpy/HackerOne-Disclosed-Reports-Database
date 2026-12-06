@@ -11,9 +11,9 @@
 | [Use After Free](use-after-free.md) | 13 | — |
 | [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 11 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
+| [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $4,600 |
 | [SQL Injection](sql-injection.md) | 10 | — |
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 9 | $800 |
-| [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 9 | $500 |
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |
@@ -70,11 +70,11 @@
 | [Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](improper-neutralization-of-directives-in-dynamically-evaluated-code-eval-injection.md) | 1 | — |
 | [Integer Underflow](integer-underflow.md) | 1 | — |
 | [Information Exposure Through an Error Message](information-exposure-through-an-error-message.md) | 1 | — |
+| [Cross-Site Request Forgery (CSRF)](cross-site-request-forgery-csrf.md) | 1 | — |
 | [Use of Hard-coded Credentials](use-of-hard-coded-credentials.md) | 1 | — |
 | [Unverified Password Change](unverified-password-change.md) | 1 | — |
 | [Classic Buffer Overflow](classic-buffer-overflow.md) | 1 | — |
 | [Use of Externally-Controlled Format String](use-of-externally-controlled-format-string.md) | 1 | — |
-| [Cross-Site Request Forgery (CSRF)](cross-site-request-forgery-csrf.md) | 1 | — |
 | [Improper Privilege Management](improper-privilege-management.md) | 1 | — |
 | [Incorrect Calculation of Buffer Size](incorrect-calculation-of-buffer-size.md) | 1 | — |
 | [Cleartext Storage of Sensitive Information](cleartext-storage-of-sensitive-information.md) | 1 | — |
