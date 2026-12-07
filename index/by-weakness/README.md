@@ -2,7 +2,7 @@
 
 | By weakness | Reports | Published bounties |
 |:--|--:|--:|
-| [Improper Access Control - Generic](improper-access-control-generic.md) | 42 | $550 |
+| [Improper Access Control - Generic](improper-access-control-generic.md) | 43 | $550 |
 | [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 32 | $1,600 |
 | [Information Disclosure](information-disclosure.md) | 23 | — |
 | [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 22 | $11,124 |
@@ -12,8 +12,8 @@
 | [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 11 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
 | [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $4,600 |
+| [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 10 | $800 |
 | [SQL Injection](sql-injection.md) | 10 | — |
-| [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 9 | $800 |
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |

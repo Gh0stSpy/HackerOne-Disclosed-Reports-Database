@@ -1,6 +1,6 @@
 # By program: Essity
 
-**26 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**27 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -30,6 +30,7 @@
 | 24 | [3986567](../../reports/3986567.md) | Authentication Bypass via CVE-2023-45023 in TYPO3 femanager on ████████ | Missing Authorization | Medium | — | 6 |
 | 25 | [3986667](../../reports/3986667.md) | Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ | Cross-site Scripting (XSS) - Stored | Medium | — | 6 |
 | 26 | [3830771](../../reports/3830771.md) | Reflected XSS in legacy CGI script /cgi-bin/████████.pl on ████████ via `████████` paramet | Cross-site Scripting (XSS) - Reflected | High | — | 5 |
+| 27 | [4205414](../../reports/4205414.md) | customers PII leak on ████████.com from sequential IDOR | Insecure Direct Object Reference (IDOR) | High | — | 0 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

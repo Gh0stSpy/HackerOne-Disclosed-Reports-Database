@@ -1,6 +1,6 @@
 # By weakness: Insecure Direct Object Reference (IDOR)
 
-**9 reports** · published bounties $800 *(most programs don't publish an amount, so this undercounts)*
+**10 reports** · published bounties $800 *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -11,8 +11,9 @@
 | 5 | [4191937](../../reports/4191937.md) | IDOR: private ████████ post comments can be read and written by any authenticated user | Essity | High | — | 36 |
 | 6 | [3689633](../../reports/3689633.md) | Hidden/restricted tags can be mutated through synonym ID paths without per-tag authorizati | Discourse | Medium | — | 31 |
 | 7 | [3259610](../../reports/3259610.md) | Unauthenticated Users Can Access Other Users’ Bug Report Attachments via Broken Access Con | U.S. Dept Of Defense | High | — | 25 |
-| 8 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Nextcloud | Low | — | 11 |
-| 9 | [4047639](../../reports/4047639.md) | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/ | Nextcloud | High | — | 10 |
+| 8 | [4047639](../../reports/4047639.md) | Nextcloud 35.0.0: CVE-2026-45281 calendar takeover is still reachable — the legacy CalDAV/ | Nextcloud | High | — | 12 |
+| 9 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Nextcloud | Low | — | 12 |
+| 10 | [4205414](../../reports/4205414.md) | customers PII leak on ████████.com from sequential IDOR | Essity | High | — | 0 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
