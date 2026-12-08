@@ -11,8 +11,8 @@
 | [Use After Free](use-after-free.md) | 13 | — |
 | [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 11 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
-| [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $4,600 |
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 10 | $800 |
+| [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $500 |
 | [SQL Injection](sql-injection.md) | 10 | — |
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
@@ -63,14 +63,14 @@
 | [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
+| [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |
 | [Buffer Under-read](buffer-under-read.md) | 1 | — |
 | [XSS Targeting HTML Attributes](xss-targeting-html-attributes.md) | 1 | — |
-| [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](improper-neutralization-of-directives-in-dynamically-evaluated-code-eval-injection.md) | 1 | — |
+| [Cross-Site Request Forgery (CSRF)](cross-site-request-forgery-csrf.md) | 1 | — |
 | [Integer Underflow](integer-underflow.md) | 1 | — |
 | [Information Exposure Through an Error Message](information-exposure-through-an-error-message.md) | 1 | — |
-| [Cross-Site Request Forgery (CSRF)](cross-site-request-forgery-csrf.md) | 1 | — |
 | [Use of Hard-coded Credentials](use-of-hard-coded-credentials.md) | 1 | — |
 | [Unverified Password Change](unverified-password-change.md) | 1 | — |
 | [Classic Buffer Overflow](classic-buffer-overflow.md) | 1 | — |

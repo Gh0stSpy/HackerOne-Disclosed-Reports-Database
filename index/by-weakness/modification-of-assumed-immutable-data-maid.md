@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [3799145](../../reports/3799145.md) | JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the sa | Node.js | Medium | — | 18 |
+| 1 | [3799145](../../reports/3799145.md) | JSON.parse() silently returns wrong object keys; one parse corrupts later parses in the sa | Node.js | Medium | — | 20 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

@@ -14,10 +14,10 @@ publicly disclosed finding.
 | | |
 |---|---|
 | Reports with full write-ups | **429** |
-| With a published bounty | 34 |
-| Total published bounties | **$68,137** |
-| Last updated | 2026-12-07 08:26 UTC |
-| Last pull | 2026-12-07T08:26:09+00:00 |
+| With a published bounty | 33 |
+| Total published bounties | **$64,037** |
+| Last updated | 2026-12-08 02:12 UTC |
+| Last pull | 2026-12-08T02:12:02+00:00 |
 
 ## Browse
 
@@ -41,7 +41,7 @@ publicly disclosed finding.
 | Use After Free | 13 |
 | Cross-site Scripting (XSS) - Stored | 11 |
 | Improper Certificate Validation | 11 |
-| Server-Side Request Forgery (SSRF) | 10 |
+| Insecure Direct Object Reference (IDOR) | 10 |
 
 ## Highest published bounties
 
@@ -52,11 +52,11 @@ publicly disclosed finding.
 | [3966160](reports/3966160.md) | Unauthenticated remote process termination of Arc RPC nodes via custom | Arc | $10,000 |
 | [3694007](reports/3694007.md) | Authenticated Elasticsearch Painless script execution via Query.search | HackerOne | $7,000 |
 | [3712279](reports/3712279.md) | Burp Suite Professional: browser-powered crawl can write attacker-cont | PortSwigger Web Security | $5,000 |
-| [3757841](reports/3757841.md) | POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding | Vercel | $4,100 |
 | [3954327](reports/3954327.md) | Unauthenticated access to Checkout Blocks employee-only endpoints expo | Shopify | $3,100 |
 | [2119149](reports/2119149.md) | Evernote(WindowsApp) XSS to RCE | Evernote | $2,000 |
 | [3734676](reports/3734676.md) | Taskcluster web-server OAuth2 authorization codes are reusable and the | Mozilla | $2,000 |
 | [2509022](reports/2509022.md) | Reflected XSS in AI Chat Bot Greetings at help.shopify.com via Markdow | Shopify | $1,600 |
+| [3852102](reports/3852102.md) | Revoked deployment collaborator regains access to private comments aft | Vercel | $1,026 |
 
 ## Build your own copy
 

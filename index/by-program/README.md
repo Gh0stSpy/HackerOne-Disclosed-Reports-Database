@@ -27,7 +27,7 @@
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
 | [Django](django.md) | 3 | — |
 | [phpBB](phpbb.md) | 3 | — |
-| [Vercel](vercel.md) | 2 | $5,126 |
+| [Vercel](vercel.md) | 2 | $1,026 |
 | [pixiv](pixiv.md) | 2 | $700 |
 | [Liberapay](liberapay.md) | 2 | $100 |
 | [Khan Academy](khan-academy.md) | 2 | — |
