@@ -16,7 +16,7 @@
 | 10 | [4151790](../../reports/4151790.md) | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in | Basecamp | Low | — | 18 |
 | 11 | [3972385](../../reports/3972385.md) | CVE-2026-82209: domain-scoped PSL domain cookie | curl | — | — | 15 |
 | 12 | [3346375](../../reports/3346375.md) | Publicly Accessible CDN Endpoint Exposing XML Metadata (including ETag) | U.S. Dept Of Defense | Low | — | 14 |
-| 13 | [3908287](../../reports/3908287.md) | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA  | MariaDB | Low | — | 12 |
+| 13 | [3908287](../../reports/3908287.md) | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA  | MariaDB | Low | — | 13 |
 | 14 | [3008481](../../reports/3008481.md) | Exposed Sensitive PDF: Misconfigured Access Controls Leading to Information Disclosure | U.S. Dept Of Defense | Medium | — | 6 |
 | 15 | [3291053](../../reports/3291053.md) | exposed FOUO documents, including Passport information | U.S. Dept Of Defense | Medium | — | 6 |
 | 16 | [3328408](../../reports/3328408.md) | Exposed wp-config.php file in ███ National Guard website | U.S. Dept Of Defense | High | — | 6 |
