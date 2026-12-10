@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **430** |
+| Reports with full write-ups | **432** |
 | With a published bounty | 33 |
 | Total published bounties | **$64,037** |
-| Last updated | 2026-12-10 03:14 UTC |
-| Last pull | 2026-12-10T03:14:07+00:00 |
+| Last updated | 2026-12-10 22:57 UTC |
+| Last pull | 2026-12-10T22:57:27+00:00 |
 
 ## Browse
 
@@ -36,8 +36,8 @@ publicly disclosed finding.
 | Cross-site Scripting (XSS) - Reflected | 32 |
 | Information Disclosure | 23 |
 | Uncontrolled Resource Consumption | 22 |
-| Improper Authentication - Generic | 17 |
-| Business Logic Errors | 15 |
+| Improper Authentication - Generic | 18 |
+| Business Logic Errors | 16 |
 | Use After Free | 13 |
 | Cross-site Scripting (XSS) - Stored | 11 |
 | Improper Certificate Validation | 11 |

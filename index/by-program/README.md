@@ -8,8 +8,8 @@
 | [Nextcloud](nextcloud.md) | 35 | $1,400 |
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
+| [WordPress](wordpress.md) | 23 | — |
 | [Weblate](weblate.md) | 21 | — |
-| [WordPress](wordpress.md) | 21 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
 | [Basecamp](basecamp.md) | 13 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |
