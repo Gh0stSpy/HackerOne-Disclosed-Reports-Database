@@ -19,9 +19,9 @@
 | [Ruby on Rails](ruby-on-rails.md) | 5 | — |
 | [Node.js](node-js.md) | 5 | — |
 | [Discourse](discourse.md) | 4 | $1,024 |
+| [DuckDuckGo](duckduckgo.md) | 4 | $500 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
 | [Shopify](shopify.md) | 3 | $4,700 |
-| [DuckDuckGo](duckduckgo.md) | 3 | $500 |
 | [CoinMate.io](coinmate-io.md) | 3 | $100 |
 | [Tor](tor.md) | 3 | $100 |
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
