@@ -5,7 +5,7 @@
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3852102](../../reports/3852102.md) | Revoked deployment collaborator regains access to private comments after active collaborat | Access Control Check Implemented After Asset is Accessed | Medium | $1,026 | 63 |
-| 2 | [3757841](../../reports/3757841.md) | POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound req | Server-Side Request Forgery (SSRF) | Critical | — | 109 |
+| 2 | [3757841](../../reports/3757841.md) | POST /v1/hooks (api.v0.dev) — SSRF protection bypass via DNS rebinding allows outbound req | Server-Side Request Forgery (SSRF) | Critical | — | 114 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

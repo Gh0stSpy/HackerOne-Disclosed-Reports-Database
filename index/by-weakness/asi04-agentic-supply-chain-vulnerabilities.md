@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [3949474](../../reports/3949474.md) | Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (bu | DuckDuckGo | Low | — | 17 |
+| 1 | [3949474](../../reports/3949474.md) | Poisoned Pipeline Execution via Explicit 'write-all' Permission in Dependabot Workflow (bu | DuckDuckGo | Low | — | 20 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
