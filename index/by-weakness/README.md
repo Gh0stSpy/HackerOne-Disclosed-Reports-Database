@@ -62,9 +62,9 @@
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
 | [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |
+| [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
 | [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
-| [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |
 | [Buffer Under-read](buffer-under-read.md) | 1 | — |
 | [XSS Targeting HTML Attributes](xss-targeting-html-attributes.md) | 1 | — |
