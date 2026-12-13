@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **432** |
+| Reports with full write-ups | **433** |
 | With a published bounty | 33 |
 | Total published bounties | **$64,037** |
-| Last updated | 2026-12-13 04:35 UTC |
-| Last pull | 2026-12-13T04:35:21+00:00 |
+| Last updated | 2026-12-13 21:49 UTC |
+| Last pull | 2026-12-13T21:49:44+00:00 |
 
 ## Browse
 
@@ -32,7 +32,7 @@ publicly disclosed finding.
 
 | Weakness | Reports |
 |:--|--:|
-| Improper Access Control - Generic | 43 |
+| Improper Access Control - Generic | 44 |
 | Cross-site Scripting (XSS) - Reflected | 32 |
 | Information Disclosure | 23 |
 | Uncontrolled Resource Consumption | 22 |

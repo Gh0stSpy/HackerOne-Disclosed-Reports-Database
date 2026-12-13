@@ -11,7 +11,7 @@
 | [WordPress](wordpress.md) | 23 | — |
 | [Weblate](weblate.md) | 21 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
-| [Basecamp](basecamp.md) | 13 | $437 |
+| [Basecamp](basecamp.md) | 14 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |
 | [Mozilla](mozilla.md) | 6 | $14,500 |
 | [PortSwigger Web Security](portswigger-web-security.md) | 6 | $7,400 |
