@@ -52,3 +52,4 @@
 | [Fastify](fastify.md) | 1 | — |
 | [Equifax-vdp](equifax-vdp.md) | 1 | — |
 | [Remitly](remitly.md) | 1 | — |
+| [ImpressCMS](impresscms.md) | 1 | — |

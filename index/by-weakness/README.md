@@ -3,7 +3,7 @@
 | By weakness | Reports | Published bounties |
 |:--|--:|--:|
 | [Improper Access Control - Generic](improper-access-control-generic.md) | 44 | $550 |
-| [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 32 | $1,600 |
+| [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 33 | $1,600 |
 | [Information Disclosure](information-disclosure.md) | 23 | — |
 | [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 22 | $11,124 |
 | [Improper Authentication - Generic](improper-authentication-generic.md) | 18 | — |
