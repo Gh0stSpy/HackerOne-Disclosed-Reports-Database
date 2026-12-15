@@ -43,7 +43,7 @@
 | 37 | [3601655](../../reports/3601655.md) | Rails::HTML::Sanitizer.allowed_uri? returns true for entity-encoded control-character-spli | — | Low | — | 23 |
 | 38 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | Improper Access Control - Generic | Low | — | 21 |
 | 39 | [3687543](../../reports/3687543.md) | `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet st | Improper Access Control - Generic | Low | — | 20 |
-| 40 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 19 |
+| 40 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 20 |
 | 41 | [4151790](../../reports/4151790.md) | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in | Information Disclosure | Low | — | 18 |
 | 42 | [3908287](../../reports/3908287.md) | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA  | Information Disclosure | Low | — | 17 |
 | 43 | [4022462](../../reports/4022462.md) | Uncaught RecursionError crash in translation-finder (deep directory tree DoS) | Uncontrolled Resource Consumption | Low | — | 16 |
