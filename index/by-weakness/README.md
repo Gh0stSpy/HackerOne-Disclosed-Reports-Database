@@ -60,8 +60,8 @@
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
 | [LLM09:2025 Misinformation](llm09-2025-misinformation.md) | 1 | — |
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
-| [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
+| [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
 | [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
