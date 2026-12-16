@@ -26,12 +26,12 @@
 | 20 | [3930957](../../reports/3930957.md) | Myndr CORS Misconfiguration | Myndr | — | — | 36 |
 | 21 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | WordPress | High | — | 36 |
 | 22 | [3876430](../../reports/3876430.md) | MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account  | MariaDB | High | — | 35 |
-| 23 | [3941626](../../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order | WordPress | High | — | 33 |
-| 24 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 32 |
-| 25 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
-| 26 | [3871816](../../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordC | WordPress | High | — | 30 |
-| 27 | [3938927](../../reports/3938927.md) | An organization admin can create an attacker-controlled organization owner via the gem tra | RubyGems | High | — | 29 |
-| 28 | [4211547](../../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redir | Basecamp | Medium | — | 29 |
+| 23 | [4211547](../../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redir | Basecamp | Medium | — | 34 |
+| 24 | [3941626](../../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order | WordPress | High | — | 33 |
+| 25 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 32 |
+| 26 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
+| 27 | [3871816](../../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordC | WordPress | High | — | 30 |
+| 28 | [3938927](../../reports/3938927.md) | An organization admin can create an attacker-controlled organization owner via the gem tra | RubyGems | High | — | 29 |
 | 29 | [3576972](../../reports/3576972.md) | Theme Access passwords could read staff-member PII through the Admin API | Shopify | Low | — | 26 |
 | 30 | [3801107](../../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPres | WordPress | Critical | — | 25 |
 | 31 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | WordPress | Medium | — | 23 |

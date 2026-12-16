@@ -5,7 +5,7 @@
 | [curl](curl.md) | 77 | — |
 | [U.S. Dept Of Defense](u-s-dept-of-defense.md) | 47 | — |
 | [MariaDB](mariadb.md) | 46 | — |
-| [Nextcloud](nextcloud.md) | 35 | $1,400 |
+| [Nextcloud](nextcloud.md) | 36 | $1,400 |
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
 | [WordPress](wordpress.md) | 23 | — |
