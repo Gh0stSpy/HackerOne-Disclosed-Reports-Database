@@ -1,6 +1,6 @@
 # By program: WordPress
 
-**23 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**24 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -27,6 +27,7 @@
 | 21 | [3878399](../../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name into active HTML | Cross-site Scripting (XSS) - DOM | Medium | — | 20 |
 | 22 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 20 |
 | 23 | [4118800](../../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket c | Improper Authentication - Generic | Medium | — | 18 |
+| 24 | [4203838](../../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org | Cross-site Scripting (XSS) - Stored | High | — | 11 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

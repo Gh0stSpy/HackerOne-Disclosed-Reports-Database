@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **435** |
-| With a published bounty | 33 |
-| Total published bounties | **$64,037** |
-| Last updated | 2026-12-17 13:19 UTC |
-| Last pull | 2026-12-17T13:18:59+00:00 |
+| Reports with full write-ups | **437** |
+| With a published bounty | 34 |
+| Total published bounties | **$64,287** |
+| Last updated | 2026-12-17 22:12 UTC |
+| Last pull | 2026-12-17T22:11:57+00:00 |
 
 ## Browse
 
@@ -39,7 +39,7 @@ publicly disclosed finding.
 | Improper Authentication - Generic | 18 |
 | Business Logic Errors | 16 |
 | Use After Free | 13 |
-| Cross-site Scripting (XSS) - Stored | 11 |
+| Cross-site Scripting (XSS) - Stored | 12 |
 | Improper Certificate Validation | 11 |
 | Insecure Direct Object Reference (IDOR) | 10 |
 

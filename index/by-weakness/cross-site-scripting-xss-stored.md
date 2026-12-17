@@ -1,6 +1,6 @@
 # By weakness: Cross-site Scripting (XSS) - Stored
 
-**11 reports** · published bounties $337 *(most programs don't publish an amount, so this undercounts)*
+**12 reports** · published bounties $337 *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -15,6 +15,7 @@
 | 9 | [4100259](../../reports/4100259.md) | Stored XSS in the Classic block element path | WordPress | — | — | 28 |
 | 10 | [3994016](../../reports/3994016.md) | Action Text to_markdown: <code>/<pre> content escapes its delimiter, letting a stored body | Ruby on Rails | Medium | — | 23 |
 | 11 | [3986667](../../reports/3986667.md) | Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ | Essity | Medium | — | 11 |
+| 12 | [4203838](../../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org | WordPress | High | — | 11 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

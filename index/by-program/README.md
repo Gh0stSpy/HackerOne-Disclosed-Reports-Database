@@ -8,7 +8,7 @@
 | [Nextcloud](nextcloud.md) | 36 | $1,400 |
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
-| [WordPress](wordpress.md) | 23 | — |
+| [WordPress](wordpress.md) | 24 | — |
 | [Weblate](weblate.md) | 21 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
 | [Basecamp](basecamp.md) | 14 | $437 |
@@ -40,6 +40,7 @@
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
 | [MetaMask](metamask.md) | 1 | $350 |
+| [FileZilla](filezilla.md) | 1 | $250 |
 | [LinkedIn](linkedin.md) | 1 | — |
 | [Sony](sony.md) | 1 | — |
 | [R3](r3.md) | 1 | — |

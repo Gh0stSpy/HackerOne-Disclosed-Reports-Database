@@ -9,7 +9,7 @@
 | [Improper Authentication - Generic](improper-authentication-generic.md) | 18 | — |
 | [Business Logic Errors](business-logic-errors.md) | 16 | $500 |
 | [Use After Free](use-after-free.md) | 13 | — |
-| [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 11 | $337 |
+| [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 12 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 10 | $800 |
 | [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $500 |
