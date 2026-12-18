@@ -26,7 +26,7 @@
 | 20 | [3930957](../../reports/3930957.md) | Myndr CORS Misconfiguration | Myndr | — | — | 36 |
 | 21 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | WordPress | High | — | 36 |
 | 22 | [3876430](../../reports/3876430.md) | MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account  | MariaDB | High | — | 35 |
-| 23 | [4211547](../../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redir | Basecamp | Medium | — | 34 |
+| 23 | [4211547](../../reports/4211547.md) | 37signals ID account takeover: Launchpad /authenticate leaks the identity sig in the redir | Basecamp | Medium | — | 35 |
 | 24 | [3941626](../../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order | WordPress | High | — | 33 |
 | 25 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 32 |
 | 26 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
@@ -46,9 +46,9 @@
 | 40 | [4059370](../../reports/4059370.md) | Mass assignment in chat.sendMessage allows unprivileged users to forge message state: pers | Rocket.Chat | Medium | — | 14 |
 | 41 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Weblate | Medium | — | 13 |
 | 42 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 10 |
-| 43 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 8 |
-| 44 | [2954381](../../reports/2954381.md) | ASBS Analytics Dashboard | U.S. Dept Of Defense | Medium | — | 5 |
-| 45 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 4 |
+| 43 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 8 |
+| 44 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 8 |
+| 45 | [2954381](../../reports/2954381.md) | ASBS Analytics Dashboard | U.S. Dept Of Defense | Medium | — | 5 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
