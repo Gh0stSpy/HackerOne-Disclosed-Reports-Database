@@ -1,11 +1,11 @@
 # By program: Weblate
 
-**21 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**22 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3869124](../../reports/3869124.md) | **Unauthenticated IDOR allows modification of payment customer billing information** | Insecure Direct Object Reference (IDOR) | High | — | 73 |
-| 2 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 48 |
+| 2 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
 | 3 | [3887969](../../reports/3887969.md) | SSRF via URL Parser Differential in `normalize_request_url` (wlc) | Server-Side Request Forgery (SSRF) | High | — | 43 |
 | 4 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Improper Access Control - Generic | Medium | — | 40 |
 | 5 | [3518571](../../reports/3518571.md) | Argument Injection in /manage/ssh/ via host parameter leads to sensitive file disclosure o | — | — | — | 34 |
@@ -25,6 +25,7 @@
 | 19 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Improper Access Control - Generic | Medium | — | 13 |
 | 20 | [4044441](../../reports/4044441.md) | Translation discovery crashes on crafted filenames (regex substitution injection) | Use of Externally-Controlled Format String | Low | — | 11 |
 | 21 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Improper Access Control - Generic | Medium | — | 8 |
+| 22 | [4213266](../../reports/4213266.md) | Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per a | Uncontrolled Resource Consumption | Medium | — | 1 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

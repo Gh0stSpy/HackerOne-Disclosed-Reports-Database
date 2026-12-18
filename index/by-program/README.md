@@ -9,7 +9,7 @@
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
 | [WordPress](wordpress.md) | 25 | — |
-| [Weblate](weblate.md) | 21 | — |
+| [Weblate](weblate.md) | 22 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
 | [Basecamp](basecamp.md) | 14 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |

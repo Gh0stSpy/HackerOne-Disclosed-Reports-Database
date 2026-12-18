@@ -4,8 +4,8 @@
 |:--|--:|--:|
 | [Improper Access Control - Generic](improper-access-control-generic.md) | 45 | $550 |
 | [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 33 | $1,600 |
+| [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 23 | $11,124 |
 | [Information Disclosure](information-disclosure.md) | 23 | — |
-| [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 22 | $11,124 |
 | [Improper Authentication - Generic](improper-authentication-generic.md) | 18 | — |
 | [Business Logic Errors](business-logic-errors.md) | 16 | $500 |
 | [Use After Free](use-after-free.md) | 13 | — |
