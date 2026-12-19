@@ -10,8 +10,8 @@
 | 4 | [3916059](../../reports/3916059.md) | CVE-2026-18924: HTTP/2 server push UAF | curl | Low | — | 14 |
 | 5 | [3771144](../../reports/3771144.md) | Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB  | MariaDB | — | — | 12 |
 | 6 | [4030333](../../reports/4030333.md) | CVE-2026-92392: HTTP/2 upload Use-After-Free | curl | High | — | 9 |
-| 7 | [3915935](../../reports/3915935.md) | Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation | MariaDB | High | — | 6 |
-| 8 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 4 |
+| 7 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 7 |
+| 8 | [3915935](../../reports/3915935.md) | Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation | MariaDB | High | — | 6 |
 | 9 | [3749204](../../reports/3749204.md) | CVE-2026-9080: UAF after pause in socket callback | curl | Low | — | 3 |
 | 10 | [3754343](../../reports/3754343.md) | CVE-2026-9546: sending old referer | curl | Low | — | 3 |
 | 11 | [4116527](../../reports/4116527.md) | CVE-2026-111878: OpenSSL provider UAF on TLS shutdown | curl | Low | — | 2 |
