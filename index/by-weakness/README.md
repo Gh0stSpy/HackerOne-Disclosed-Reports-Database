@@ -2,13 +2,13 @@
 
 | By weakness | Reports | Published bounties |
 |:--|--:|--:|
-| [Improper Access Control - Generic](improper-access-control-generic.md) | 45 | $550 |
+| [Improper Access Control - Generic](improper-access-control-generic.md) | 46 | $550 |
 | [Cross-site Scripting (XSS) - Reflected](cross-site-scripting-xss-reflected.md) | 33 | $1,600 |
 | [Uncontrolled Resource Consumption](uncontrolled-resource-consumption.md) | 23 | $11,124 |
 | [Information Disclosure](information-disclosure.md) | 23 | — |
 | [Improper Authentication - Generic](improper-authentication-generic.md) | 18 | — |
 | [Business Logic Errors](business-logic-errors.md) | 16 | $500 |
-| [Use After Free](use-after-free.md) | 13 | — |
+| [Use After Free](use-after-free.md) | 14 | — |
 | [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 12 | $337 |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 10 | $800 |
@@ -17,11 +17,11 @@
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |
+| [OS Command Injection](os-command-injection.md) | 6 | — |
 | [Stack Overflow](stack-overflow.md) | 6 | — |
 | [Authentication Bypass by Primary Weakness](authentication-bypass-by-primary-weakness.md) | 6 | — |
 | [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 5 | $3,100 |
 | [Improper Input Validation](improper-input-validation.md) | 5 | $500 |
-| [OS Command Injection](os-command-injection.md) | 5 | — |
 | [Cross-site Scripting (XSS) - DOM](cross-site-scripting-xss-dom.md) | 5 | — |
 | [Open Redirect](open-redirect.md) | 5 | — |
 | [Buffer Over-read](buffer-over-read.md) | 5 | — |

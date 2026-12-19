@@ -9,9 +9,9 @@
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
 | [WordPress](wordpress.md) | 25 | — |
-| [Weblate](weblate.md) | 22 | — |
+| [Weblate](weblate.md) | 23 | — |
 | [AWS VDP](aws-vdp.md) | 19 | — |
-| [Basecamp](basecamp.md) | 14 | $437 |
+| [Basecamp](basecamp.md) | 15 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |
 | [Mozilla](mozilla.md) | 6 | $14,500 |
 | [PortSwigger Web Security](portswigger-web-security.md) | 6 | $7,400 |
@@ -21,12 +21,12 @@
 | [Discourse](discourse.md) | 4 | $1,024 |
 | [DuckDuckGo](duckduckgo.md) | 4 | $500 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
+| [phpBB](phpbb.md) | 4 | — |
 | [Shopify](shopify.md) | 3 | $4,700 |
 | [CoinMate.io](coinmate-io.md) | 3 | $100 |
 | [Tor](tor.md) | 3 | $100 |
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
 | [Django](django.md) | 3 | — |
-| [phpBB](phpbb.md) | 3 | — |
 | [Vercel](vercel.md) | 2 | $1,026 |
 | [pixiv](pixiv.md) | 2 | $700 |
 | [Liberapay](liberapay.md) | 2 | $100 |
