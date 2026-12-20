@@ -18,7 +18,7 @@
 | 12 | [3972760](../../reports/3972760.md) | Open redirect on app.hey.com bypasses HEY desktop's internal-origin allowlist and loads at | Open Redirect | Medium | — | 34 |
 | 13 | [3981292](../../reports/3981292.md) | Cross-account XSS on app.basecamp.com: oEmbed option injection chained through Turbo defea | Cross-site Scripting (XSS) - Generic | High | — | 28 |
 | 14 | [4151790](../../reports/4151790.md) | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in | Information Disclosure | Low | — | 18 |
-| 15 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Use After Free | High | — | 11 |
+| 15 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Use After Free | High | — | 14 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
