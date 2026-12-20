@@ -42,10 +42,10 @@
 | 36 | [4038342](../../reports/4038342.md) | dns.resolve truncates names containing NUL char | Node.js | High | — | 19 |
 | 37 | [3506873](../../reports/3506873.md) | Shared smart albums in the Photos app can expose files outside the album owner's configure | Nextcloud | Medium | — | 18 |
 | 38 | [4119675](../../reports/4119675.md) | Project-scoped language_aliases reaches LanguageManager.auto_create() unvalidated, creatin | Weblate | Medium | — | 18 |
-| 39 | [3836021](../../reports/3836021.md) | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and w | MariaDB | High | — | 14 |
-| 40 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 14 |
-| 41 | [4059370](../../reports/4059370.md) | Mass assignment in chat.sendMessage allows unprivileged users to forge message state: pers | Rocket.Chat | Medium | — | 14 |
-| 42 | [3909099](../../reports/3909099.md) | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthori | phpBB | High | — | 13 |
+| 39 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 15 |
+| 40 | [3836021](../../reports/3836021.md) | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and w | MariaDB | High | — | 14 |
+| 41 | [3909099](../../reports/3909099.md) | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthori | phpBB | High | — | 14 |
+| 42 | [4059370](../../reports/4059370.md) | Mass assignment in chat.sendMessage allows unprivileged users to forge message state: pers | Rocket.Chat | Medium | — | 14 |
 | 43 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Weblate | Medium | — | 13 |
 | 44 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 10 |
 | 45 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 8 |
