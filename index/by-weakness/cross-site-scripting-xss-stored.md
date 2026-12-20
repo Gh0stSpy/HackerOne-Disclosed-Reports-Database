@@ -13,7 +13,7 @@
 | 7 | [3594137](../../reports/3594137.md) | Stored XSS in attachment-display exploitable through SameSite | Nextcloud | Medium | — | 39 |
 | 8 | [3931771](../../reports/3931771.md) | Author → stored XSS in wp-admin: unescaped sub-size filename from attachment metadata brea | WordPress | Critical | — | 32 |
 | 9 | [4100259](../../reports/4100259.md) | Stored XSS in the Classic block element path | WordPress | — | — | 28 |
-| 10 | [4203838](../../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org | WordPress | High | — | 24 |
+| 10 | [4203838](../../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org | WordPress | High | — | 25 |
 | 11 | [3994016](../../reports/3994016.md) | Action Text to_markdown: <code>/<pre> content escapes its delimiter, letting a stored body | Ruby on Rails | Medium | — | 23 |
 | 12 | [3986667](../../reports/3986667.md) | Stored XSS in TYPO3 femanager backend via unsanitized registration fields on ████████ | Essity | Medium | — | 11 |
 

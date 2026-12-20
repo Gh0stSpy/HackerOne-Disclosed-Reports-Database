@@ -1,6 +1,6 @@
 # By weakness: Improper Authentication - Generic
 
-**18 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**19 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -20,8 +20,9 @@
 | 14 | [3889667](../../reports/3889667.md) | ACL cache collision lets a role inherit privileges from a same-named socket user | MariaDB | Medium | — | 8 |
 | 15 | [2665879](../../reports/2665879.md) | Improper Authentication Allows Making Requests as Other Users | U.S. Dept Of Defense | Medium | — | 6 |
 | 16 | [3744543](../../reports/3744543.md) | CVE-2026-8927: env-set cross-proxy Digest auth state leak | curl | Medium | — | 3 |
-| 17 | [3972094](../../reports/3972094.md) | CVE-2026-87861: cross-origin reuse of a Negotiate connection | curl | Low | — | 1 |
-| 18 | [4136767](../../reports/4136767.md) | CVE-2026-115529: Schannel TLS auto client session resumption | curl | Low | — | 1 |
+| 17 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Discourse | Critical | — | 2 |
+| 18 | [3972094](../../reports/3972094.md) | CVE-2026-87861: cross-origin reuse of a Negotiate connection | curl | Low | — | 1 |
+| 19 | [4136767](../../reports/4136767.md) | CVE-2026-115529: Schannel TLS auto client session resumption | curl | Low | — | 1 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
