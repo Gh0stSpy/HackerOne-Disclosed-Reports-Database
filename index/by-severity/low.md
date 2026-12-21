@@ -28,7 +28,7 @@
 | 22 | [3478646](../../reports/3478646.md) | GitHub Retired UsernameTakeover From  [aws/████████] | Inclusion of Functionality from Untrusted Control Sphere | Low | — | 48 |
 | 23 | [4071670](../../reports/4071670.md) | HackerOne Code: a live password reset token reaches Datadog RUM, and the same session reco | Insufficiently Protected Credentials | Low | — | 46 |
 | 24 | [2061982](../../reports/2061982.md) | Create account without auth via response manipulation | Business Logic Errors | Low | — | 40 |
-| 25 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 39 |
+| 25 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 40 |
 | 26 | [3325582](../../reports/3325582.md) | User Can Delete Other Users' Personal Access Tokens at /delete-token/{token_id}/ on Mozill | Improper Access Control - Generic | Low | — | 38 |
 | 27 | [3863343](../../reports/3863343.md) | DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attac | Cross-site Scripting (XSS) - DOM | Low | — | 38 |
 | 28 | [3584903](../../reports/3584903.md) | CVE-2026-3784: wrong proxy connection reuse with credentials | Incorrect Authorization | Low | — | 30 |
@@ -45,7 +45,7 @@
 | 39 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | Improper Access Control - Generic | Low | — | 21 |
 | 40 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 21 |
 | 41 | [3687543](../../reports/3687543.md) | `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet st | Improper Access Control - Generic | Low | — | 20 |
-| 42 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | Improper Access Control - Generic | Low | — | 18 |
+| 42 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | Improper Access Control - Generic | Low | — | 19 |
 | 43 | [4151790](../../reports/4151790.md) | Public board pages are served Cache-Control: public with no Vary: Cookie, so a   signed-in | Information Disclosure | Low | — | 18 |
 | 44 | [3908287](../../reports/3908287.md) | GRANT OPTION-only user can enumerate all database names via SHOW DATABASES / I_S.SCHEMATA  | Information Disclosure | Low | — | 17 |
 | 45 | [4022462](../../reports/4022462.md) | Uncaught RecursionError crash in translation-finder (deep directory tree DoS) | Uncontrolled Resource Consumption | Low | — | 16 |

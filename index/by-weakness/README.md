@@ -26,9 +26,9 @@
 | [Open Redirect](open-redirect.md) | 5 | — |
 | [Buffer Over-read](buffer-over-read.md) | 5 | — |
 | [Privacy Violation](privacy-violation.md) | 4 | $250 |
+| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 4 | $450 |
 | [Privilege Escalation](privilege-escalation.md) | 4 | — |
 | [Violation of Secure Design Principles](violation-of-secure-design-principles.md) | 4 | — |
-| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 3 | $450 |
 | [Missing Required Cryptographic Step](missing-required-cryptographic-step.md) | 3 | — |
 | [HTTP Request Smuggling](http-request-smuggling.md) | 3 | — |
 | [Resource Injection](resource-injection.md) | 3 | — |

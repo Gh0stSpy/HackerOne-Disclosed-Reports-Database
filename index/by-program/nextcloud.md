@@ -18,9 +18,9 @@
 | 12 | [3443563](../../reports/3443563.md) | Roundcube Webmail Style Sanitizer can be bypassed using CSS Character Escapes | Information Disclosure | Medium | — | 46 |
 | 13 | [3490059](../../reports/3490059.md) | Unicode RTLO character allowed in uploaded filenames leading to executable file upload and | Violation of Secure Design Principles | Medium | — | 46 |
 | 14 | [3590586](../../reports/3590586.md) | position: fixed !important bypasses CSS sanitizer's fixed-position mitigation, enabling fu | Resource Injection | Medium | — | 44 |
-| 15 | [3594137](../../reports/3594137.md) | Stored XSS in attachment-display exploitable through SameSite | Cross-site Scripting (XSS) - Stored | Medium | — | 39 |
-| 16 | [3674940](../../reports/3674940.md) | Critical broken access control: API-only delegated admin can enumerate all Team Folders an | Improper Access Control - Generic | Medium | — | 39 |
-| 17 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 39 |
+| 15 | [4084889](../../reports/4084889.md) | end_to_end_encryption: the v1 metadata read accepts a share token for any file ID the owne | Insecure Direct Object Reference (IDOR) | Low | — | 40 |
+| 16 | [3594137](../../reports/3594137.md) | Stored XSS in attachment-display exploitable through SameSite | Cross-site Scripting (XSS) - Stored | Medium | — | 39 |
+| 17 | [3674940](../../reports/3674940.md) | Critical broken access control: API-only delegated admin can enumerate all Team Folders an | Improper Access Control - Generic | Medium | — | 39 |
 | 18 | [3590583](../../reports/3590583.md) | Unquoted body background attribute enables CSS injection that bypasses remote image blocki | Resource Injection | Medium | — | 34 |
 | 19 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Improper Access Control - Generic | Medium | — | 32 |
 | 20 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Improper Access Control - Generic | Medium | — | 31 |
@@ -39,7 +39,7 @@
 | 33 | [3772818](../../reports/3772818.md) | Code injection allows unprivileged local attacker to execute arbitrary code in Nextcloud's | Code Injection | Low | — | 12 |
 | 34 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Improper Access Control - Generic | Low | — | 10 |
 | 35 | [3943436](../../reports/3943436.md) | Unauthenticated attacker can book appointments at arbitrary times, including outside avail | Business Logic Errors | Low | — | 10 |
-| 36 | [4166876](../../reports/4166876.md) | CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1 | Cross-Site Request Forgery (CSRF) | Medium | — | 8 |
+| 36 | [4166876](../../reports/4166876.md) | CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1 | Cross-Site Request Forgery (CSRF) | Medium | — | 9 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

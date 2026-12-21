@@ -8,8 +8,8 @@
 | 2 | [3558713](../../reports/3558713.md) | Command Injection via Unsanitized Bundling Options in `aws-cdk-lib/aws-lambda-nodejs` | AWS VDP | High | — | 48 |
 | 3 | [4077800](../../reports/4077800.md) | Unescaped consent-prompt renderer (HTML()) enables concealed-approval OS command injection | AWS VDP | Medium | — | 36 |
 | 4 | [3874004](../../reports/3874004.md) | Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() | Weblate | High | — | 34 |
-| 5 | [3633123](../../reports/3633123.md) | Incomplete Input Sanitization in CodeInterpreter install_packages Allows Command Injection | AWS VDP | High | — | 24 |
-| 6 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | Weblate | Critical | — | 23 |
+| 5 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | Weblate | Critical | — | 28 |
+| 6 | [3633123](../../reports/3633123.md) | Incomplete Input Sanitization in CodeInterpreter install_packages Allows Command Injection | AWS VDP | High | — | 24 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
