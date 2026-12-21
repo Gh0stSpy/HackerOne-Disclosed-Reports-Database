@@ -17,7 +17,7 @@
 | 11 | [3828431](../../reports/3828431.md) | PII Exposure of Credit Applications and Social Security Numbers equifax-6070.my.salesforce | Equifax-vdp | High | — | 24 |
 | 12 | [4118800](../../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket c | WordPress | Medium | — | 18 |
 | 13 | [3636758](../../reports/3636758.md) | Cross-room signaling injection enabling unauthorized force-mute | Nextcloud | Low | — | 12 |
-| 14 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Discourse | Critical | — | 8 |
+| 14 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Discourse | Critical | — | 11 |
 | 15 | [3889667](../../reports/3889667.md) | ACL cache collision lets a role inherit privileges from a same-named socket user | MariaDB | Medium | — | 8 |
 | 16 | [2665879](../../reports/2665879.md) | Improper Authentication Allows Making Requests as Other Users | U.S. Dept Of Defense | Medium | — | 6 |
 | 17 | [3744543](../../reports/3744543.md) | CVE-2026-8927: env-set cross-proxy Digest auth state leak | curl | Medium | — | 3 |

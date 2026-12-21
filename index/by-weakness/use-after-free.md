@@ -6,9 +6,9 @@
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3591944](../../reports/3591944.md) | CVE-2026-3805: use after free in SMB connection reuse | curl | Medium | — | 34 |
 | 2 | [4237284](../../reports/4237284.md) | CVE-2026-125702: failed redirect another protocol upload UAF | curl | Medium | — | 17 |
-| 3 | [3856148](../../reports/3856148.md) | Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST | MariaDB | Critical | — | 14 |
-| 4 | [3916059](../../reports/3916059.md) | CVE-2026-18924: HTTP/2 server push UAF | curl | Low | — | 14 |
-| 5 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 14 |
+| 3 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 16 |
+| 4 | [3856148](../../reports/3856148.md) | Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST | MariaDB | Critical | — | 14 |
+| 5 | [3916059](../../reports/3916059.md) | CVE-2026-18924: HTTP/2 server push UAF | curl | Low | — | 14 |
 | 6 | [3771144](../../reports/3771144.md) | Use-After-Free in BTREE Index Traversal via Stale key_version in heap_update() in MariaDB  | MariaDB | — | — | 12 |
 | 7 | [4030333](../../reports/4030333.md) | CVE-2026-92392: HTTP/2 upload Use-After-Free | curl | High | — | 9 |
 | 8 | [3915935](../../reports/3915935.md) | Heap Use-After-Free in Materialized_cursor::open via SYS_REFCURSOR Array Reallocation | MariaDB | High | — | 6 |
