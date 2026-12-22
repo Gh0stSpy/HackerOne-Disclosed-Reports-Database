@@ -29,7 +29,7 @@
 | 23 | [3878399](../../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name into active HTML | Cross-site Scripting (XSS) - DOM | Medium | — | 20 |
 | 24 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | Improper Access Control - Generic | Low | — | 20 |
 | 25 | [4118800](../../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket c | Improper Authentication - Generic | Medium | — | 18 |
-| 26 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 12 |
+| 26 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 15 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

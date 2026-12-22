@@ -5,7 +5,7 @@
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3591944](../../reports/3591944.md) | CVE-2026-3805: use after free in SMB connection reuse | curl | Medium | — | 34 |
-| 2 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 24 |
+| 2 | [3957761](../../reports/3957761.md) | Avatar upload reaches libwmf command-execution primitive | Basecamp | High | — | 26 |
 | 3 | [4237284](../../reports/4237284.md) | CVE-2026-125702: failed redirect another protocol upload UAF | curl | Medium | — | 17 |
 | 4 | [3856148](../../reports/3856148.md) | Low-privilege RCE in MariaDB: SYS_REFCURSOR cursor-array use-after-free chained with an ST | MariaDB | Critical | — | 14 |
 | 5 | [3916059](../../reports/3916059.md) | CVE-2026-18924: HTTP/2 server push UAF | curl | Low | — | 14 |
