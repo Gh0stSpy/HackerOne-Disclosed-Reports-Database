@@ -30,8 +30,8 @@
 | 24 | [3301553](../../reports/3301553.md) | Cross-User Lock/Unlock via Absolute DAV Path | Improper Authentication - Generic | Medium | — | 24 |
 | 25 | [3485178](../../reports/3485178.md) | Deck app: Invalid tag color is accepted by API and breaks frontend UI | Business Logic Errors | Low | — | 23 |
 | 26 | [3913007](../../reports/3913007.md) | SMTP header injection via C-escape `\r` in the recipient display name | Buffer Over-read | — | — | 23 |
-| 27 | [3913012](../../reports/3913012.md) | Persistent SMTP header injection via identity `organization` / `name` | Buffer Under-read | — | — | 19 |
-| 28 | [4045198](../../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a local account id with user enum | Privacy Violation | Medium | — | 19 |
+| 27 | [4045198](../../reports/4045198.md) | nextcloud/mail: avatars endpoint resolves any address to a local account id with user enum | Privacy Violation | Medium | — | 20 |
+| 28 | [3913012](../../reports/3913012.md) | Persistent SMTP header injection via identity `organization` / `name` | Buffer Under-read | — | — | 19 |
 | 29 | [3506873](../../reports/3506873.md) | Shared smart albums in the Photos app can expose files outside the album owner's configure | Improper Access Control - Generic | Medium | — | 18 |
 | 30 | [4004074](../../reports/4004074.md) | Nextcloud subadmin → admin takeover when allowed_admin_ranges is set: SubAdmin::isUserAcce | Privilege Escalation | Medium | — | 17 |
 | 31 | [3303283](../../reports/3303283.md) | Unauthenticated blind SSRF in Circles signature verification bypasses Nextcloud local-addr | Server-Side Request Forgery (SSRF) | Medium | — | 15 |
@@ -39,7 +39,7 @@
 | 33 | [3772818](../../reports/3772818.md) | Code injection allows unprivileged local attacker to execute arbitrary code in Nextcloud's | Code Injection | Low | — | 12 |
 | 34 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Improper Access Control - Generic | Low | — | 10 |
 | 35 | [3943436](../../reports/3943436.md) | Unauthenticated attacker can book appointments at arbitrary times, including outside avail | Business Logic Errors | Low | — | 10 |
-| 36 | [4166876](../../reports/4166876.md) | CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1 | Cross-Site Request Forgery (CSRF) | Medium | — | 9 |
+| 36 | [4166876](../../reports/4166876.md) | CSRF Protection Bypass Allows Bulk Mailbox Purge via Tokenless GET Requests in Roundcube 1 | Cross-Site Request Forgery (CSRF) | Medium | — | 10 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
