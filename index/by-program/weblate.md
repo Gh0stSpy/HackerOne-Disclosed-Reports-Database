@@ -7,8 +7,8 @@
 | 1 | [3869124](../../reports/3869124.md) | **Unauthenticated IDOR allows modification of payment customer billing information** | Insecure Direct Object Reference (IDOR) | High | — | 73 |
 | 2 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
 | 3 | [3887969](../../reports/3887969.md) | SSRF via URL Parser Differential in `normalize_request_url` (wlc) | Server-Side Request Forgery (SSRF) | High | — | 43 |
-| 4 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 41 |
-| 5 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Improper Access Control - Generic | Medium | — | 40 |
+| 4 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 42 |
+| 5 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Improper Access Control - Generic | Medium | — | 41 |
 | 6 | [4059744](../../reports/4059744.md) | Anonymous API Rate Limit Bypass via X-Forwarded-For | Uncontrolled Resource Consumption | Medium | — | 35 |
 | 7 | [3518571](../../reports/3518571.md) | Argument Injection in /manage/ssh/ via host parameter leads to sensitive file disclosure o | — | — | — | 34 |
 | 8 | [3874004](../../reports/3874004.md) | Incomplete fix for CVE-2022-23915: Mercurial argument injection in HgRepository.get_file() | OS Command Injection | High | — | 34 |
@@ -26,8 +26,8 @@
 | 20 | [4213266](../../reports/4213266.md) | Transifex reference resolution re-walks the section tree per substitution: ~49 s CPU per a | Uncontrolled Resource Consumption | Medium | — | 14 |
 | 21 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Improper Access Control - Generic | Medium | — | 13 |
 | 22 | [4044441](../../reports/4044441.md) | Translation discovery crashes on crafted filenames (regex substitution injection) | Use of Externally-Controlled Format String | Low | — | 11 |
-| 23 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Improper Access Control - Generic | Medium | — | 8 |
-| 24 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Improper Access Control - Generic | Low | — | 7 |
+| 23 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Improper Access Control - Generic | Low | — | 11 |
+| 24 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Improper Access Control - Generic | Medium | — | 8 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

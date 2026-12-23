@@ -10,10 +10,10 @@
 | [Business Logic Errors](business-logic-errors.md) | 16 | $500 |
 | [Use After Free](use-after-free.md) | 14 | — |
 | [Cross-site Scripting (XSS) - Stored](cross-site-scripting-xss-stored.md) | 12 | $337 |
+| [SQL Injection](sql-injection.md) | 11 | — |
 | [Improper Certificate Validation](improper-certificate-validation.md) | 11 | — |
 | [Insecure Direct Object Reference (IDOR)](insecure-direct-object-reference-idor.md) | 10 | $800 |
 | [Server-Side Request Forgery (SSRF)](server-side-request-forgery-ssrf.md) | 10 | $500 |
-| [SQL Injection](sql-injection.md) | 10 | — |
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |
@@ -58,9 +58,9 @@
 | [Insecure Default Initialization of Resource](insecure-default-initialization-of-resource.md) | 1 | — |
 | [NULL Pointer Dereference](null-pointer-dereference.md) | 1 | — |
 | [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
+| [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
 | [LLM09:2025 Misinformation](llm09-2025-misinformation.md) | 1 | — |
-| [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
 | [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |

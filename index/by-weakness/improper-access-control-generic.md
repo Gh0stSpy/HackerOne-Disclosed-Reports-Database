@@ -19,11 +19,11 @@
 | 13 | [3417759](../../reports/3417759.md) | Broken Access Control on **healthwatch.trellix.com** Leading to Unauthorized Access and Se | Trellix | Medium | — | 46 |
 | 14 | [4035023](../../reports/4035023.md) | Ordinary HEY user can make HEY originate authenticated mail from attacker-selected @hey.co | Basecamp | High | — | 44 |
 | 15 | [4029867](../../reports/4029867.md) | WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre | WordPress | Medium | — | 42 |
-| 16 | [3619409](../../reports/3619409.md) | Windows installer grants low-privileged users write access to executable P2Pool directory, | Monero | High | — | 40 |
-| 17 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Weblate | Medium | — | 40 |
+| 16 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Weblate | Medium | — | 41 |
+| 17 | [3619409](../../reports/3619409.md) | Windows installer grants low-privileged users write access to executable P2Pool directory, | Monero | High | — | 40 |
 | 18 | [3674940](../../reports/3674940.md) | Critical broken access control: API-only delegated admin can enumerate all Team Folders an | Nextcloud | Medium | — | 39 |
 | 19 | [3325582](../../reports/3325582.md) | User Can Delete Other Users' Personal Access Tokens at /delete-token/{token_id}/ on Mozill | Mozilla | Low | — | 38 |
-| 20 | [3909099](../../reports/3909099.md) | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthori | phpBB | High | — | 36 |
+| 20 | [3909099](../../reports/3909099.md) | MCP `topic_view` Mode Allows Forum-Scoped Moderators to Read Topics and Posts in Unauthori | phpBB | High | — | 37 |
 | 21 | [3930957](../../reports/3930957.md) | Myndr CORS Misconfiguration | Myndr | — | — | 36 |
 | 22 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | WordPress | High | — | 36 |
 | 23 | [3876430](../../reports/3876430.md) | MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account  | MariaDB | High | — | 35 |
@@ -38,8 +38,8 @@
 | 32 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | WordPress | Medium | — | 23 |
 | 33 | [3930102](../../reports/3930102.md) | CORS Misconfiguration / Broken Access Control | Myndr | — | — | 22 |
 | 34 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | WordPress | Low | — | 21 |
-| 35 | [3687543](../../reports/3687543.md) | `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet st | Monero | Low | — | 20 |
-| 36 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 20 |
+| 35 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 21 |
+| 36 | [3687543](../../reports/3687543.md) | `relay_tx` wallet-rpc skips `--restricted-rpc` guard and lets any caller corrupt wallet st | Monero | Low | — | 20 |
 | 37 | [3908943](../../reports/3908943.md) | DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation | MariaDB | High | — | 19 |
 | 38 | [4038342](../../reports/4038342.md) | dns.resolve truncates names containing NUL char | Node.js | High | — | 19 |
 | 39 | [3506873](../../reports/3506873.md) | Shared smart albums in the Photos app can expose files outside the album owner's configure | Nextcloud | Medium | — | 18 |
@@ -47,9 +47,9 @@
 | 41 | [3836021](../../reports/3836021.md) | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and w | MariaDB | High | — | 14 |
 | 42 | [4059370](../../reports/4059370.md) | Mass assignment in chat.sendMessage allows unprivileged users to forge message state: pers | Rocket.Chat | Medium | — | 14 |
 | 43 | [4118627](../../reports/4118627.md) | weblate.org: a removed customer owner regains ownership with one GET to /fosdem/donate/, e | Weblate | Medium | — | 13 |
-| 44 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 10 |
-| 45 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 8 |
-| 46 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Weblate | Low | — | 7 |
+| 44 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Weblate | Low | — | 11 |
+| 45 | [3533697](../../reports/3533697.md) | Public collectives allow to create pages | Nextcloud | Low | — | 10 |
+| 46 | [4162843](../../reports/4162843.md) | Inconsistent Authorization Allows Glossary Terminology Flag Updates Without `"glossary.edi | Weblate | Medium | — | 8 |
 | 47 | [2954381](../../reports/2954381.md) | ASBS Analytics Dashboard | U.S. Dept Of Defense | Medium | — | 5 |
 
 ---

@@ -13,11 +13,11 @@ publicly disclosed finding.
 
 | | |
 |---|---|
-| Reports with full write-ups | **445** |
+| Reports with full write-ups | **446** |
 | With a published bounty | 34 |
 | Total published bounties | **$64,287** |
-| Last updated | 2026-12-23 06:10 UTC |
-| Last pull | 2026-12-23T06:09:55+00:00 |
+| Last updated | 2026-12-23 13:57 UTC |
+| Last pull | 2026-12-23T13:57:16+00:00 |
 
 ## Browse
 
@@ -40,8 +40,8 @@ publicly disclosed finding.
 | Business Logic Errors | 16 |
 | Use After Free | 14 |
 | Cross-site Scripting (XSS) - Stored | 12 |
+| SQL Injection | 11 |
 | Improper Certificate Validation | 11 |
-| Insecure Direct Object Reference (IDOR) | 10 |
 
 ## Highest published bounties
 

@@ -3,8 +3,8 @@
 | By program | Reports | Published bounties |
 |:--|--:|--:|
 | [curl](curl.md) | 77 | — |
+| [MariaDB](mariadb.md) | 47 | — |
 | [U.S. Dept Of Defense](u-s-dept-of-defense.md) | 47 | — |
-| [MariaDB](mariadb.md) | 46 | — |
 | [Nextcloud](nextcloud.md) | 36 | $1,400 |
 | [Essity](essity.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
