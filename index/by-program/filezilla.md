@@ -4,7 +4,7 @@
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [4188849](../../reports/4188849.md) | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization | — | Low | $250 | 19 |
+| 1 | [4188849](../../reports/4188849.md) | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization | — | Low | $250 | 20 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

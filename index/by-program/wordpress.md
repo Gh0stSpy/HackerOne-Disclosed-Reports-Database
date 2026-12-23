@@ -1,6 +1,6 @@
 # By program: WordPress
 
-**26 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
+**27 reports** · published bounties — *(most programs don't publish an amount, so this undercounts)*
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
@@ -24,12 +24,13 @@
 | 18 | [3801107](../../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPres | Improper Access Control - Generic | Critical | — | 25 |
 | 19 | [3460138](../../reports/3460138.md) | Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing  | — | — | — | 24 |
 | 20 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | Improper Access Control - Generic | Medium | — | 23 |
-| 21 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 22 |
+| 21 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 23 |
 | 22 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | Improper Access Control - Generic | Low | — | 21 |
 | 23 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | Improper Access Control - Generic | Low | — | 21 |
 | 24 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 21 |
 | 25 | [3878399](../../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name into active HTML | Cross-site Scripting (XSS) - DOM | Medium | — | 20 |
 | 26 | [4118800](../../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket c | Improper Authentication - Generic | Medium | — | 18 |
+| 27 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 4 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*

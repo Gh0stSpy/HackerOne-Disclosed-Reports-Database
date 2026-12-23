@@ -9,12 +9,12 @@
 | 3 | [3849007](../../reports/3849007.md) | MariaDB CLI Utility Issues | MariaDB | — | — | 27 |
 | 4 | [3873072](../../reports/3873072.md) | Unauthenticated SQL Injection via REST Batch Route Confusion ████████ | Essity | Critical | — | 14 |
 | 5 | [3809973](../../reports/3809973.md) | Error-Based SQL Injection in ████████.com Login/Password Reset (username parameter) | Essity | Critical | — | 11 |
-| 6 | [3006666](../../reports/3006666.md) | Error-based blind SQL injection | U.S. Dept Of Defense | Medium | — | 6 |
-| 7 | [3890289](../../reports/3890289.md) | Connector/C++ string escaper re-escapes its own output, enabling SQL injection | MariaDB | Medium | — | 6 |
-| 8 | [3890329](../../reports/3890329.md) | Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL | MariaDB | Medium | — | 6 |
-| 9 | [3848978](../../reports/3848978.md) | `SHOW [CREATE\|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation | MariaDB | — | — | 5 |
-| 10 | [3891779](../../reports/3891779.md) | Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_Dy | MariaDB | Medium | — | 4 |
-| 11 | [4084798](../../reports/4084798.md) | Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLA | MariaDB | Medium | — | 1 |
+| 6 | [4084798](../../reports/4084798.md) | Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLA | MariaDB | Medium | — | 7 |
+| 7 | [3006666](../../reports/3006666.md) | Error-based blind SQL injection | U.S. Dept Of Defense | Medium | — | 6 |
+| 8 | [3890289](../../reports/3890289.md) | Connector/C++ string escaper re-escapes its own output, enabling SQL injection | MariaDB | Medium | — | 6 |
+| 9 | [3890329](../../reports/3890329.md) | Connector/C++ ignores allowMultiQueries and injects savepoint names into SQL | MariaDB | Medium | — | 6 |
+| 10 | [3848978](../../reports/3848978.md) | `SHOW [CREATE\|GRANTS] ...` / `mariadb-dump` Unescaped SQL Generation | MariaDB | — | — | 5 |
+| 11 | [3891779](../../reports/3891779.md) | Connector/ODBC injects unquoted column names into positioned DELETE and UPDATE via MADB_Dy | MariaDB | Medium | — | 4 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
