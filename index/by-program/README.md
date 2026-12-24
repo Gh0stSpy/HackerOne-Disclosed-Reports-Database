@@ -16,10 +16,10 @@
 | [Mozilla](mozilla.md) | 6 | $14,500 |
 | [PortSwigger Web Security](portswigger-web-security.md) | 6 | $7,400 |
 | [Discourse](discourse.md) | 5 | $1,024 |
+| [DuckDuckGo](duckduckgo.md) | 5 | $500 |
 | [Rocket.Chat](rocket-chat.md) | 5 | — |
 | [Ruby on Rails](ruby-on-rails.md) | 5 | — |
 | [Node.js](node-js.md) | 5 | — |
-| [DuckDuckGo](duckduckgo.md) | 4 | $500 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
 | [phpBB](phpbb.md) | 4 | — |
 | [Shopify](shopify.md) | 3 | $4,700 |
