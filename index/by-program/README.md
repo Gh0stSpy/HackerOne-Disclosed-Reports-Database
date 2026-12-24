@@ -20,10 +20,10 @@
 | [Rocket.Chat](rocket-chat.md) | 5 | — |
 | [Ruby on Rails](ruby-on-rails.md) | 5 | — |
 | [Node.js](node-js.md) | 5 | — |
+| [CoinMate.io](coinmate-io.md) | 4 | $150 |
 | [Lovable VDP](lovable-vdp.md) | 4 | — |
 | [phpBB](phpbb.md) | 4 | — |
 | [Shopify](shopify.md) | 3 | $4,700 |
-| [CoinMate.io](coinmate-io.md) | 3 | $100 |
 | [Tor](tor.md) | 3 | $100 |
 | [arkadiyt-projects](arkadiyt-projects.md) | 3 | — |
 | [Django](django.md) | 3 | — |
