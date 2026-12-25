@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [3682095](../../reports/3682095.md) | OTP and Identity Verification Bypass via Direct API Request in Registration Flow | CoinMate.io | Medium | $50 | 6 |
+| 1 | [3682095](../../reports/3682095.md) | OTP and Identity Verification Bypass via Direct API Request in Registration Flow | CoinMate.io | Medium | $50 | 13 |
 | 2 | [3676308](../../reports/3676308.md) | POST /api/bitcoinWithdrawalFees returns financial data without authentication despite bein | CoinMate.io | Medium | — | 92 |
 | 3 | [3994056](../../reports/3994056.md) | Full Admin Takeover of R3 Limited's JFrog Artifactory - 292 Users, Corda Enterprise & CBDC | R3 | Critical | — | 92 |
 | 4 | [3620006](../../reports/3620006.md) | Wallet RPC Restricted-Mode Policy Bypass | Monero | High | — | 54 |
