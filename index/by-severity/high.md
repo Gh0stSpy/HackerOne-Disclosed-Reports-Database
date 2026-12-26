@@ -64,7 +64,7 @@
 | 58 | [3794259](../../reports/3794259.md) | Unauthenticated .NET SOAP services on www.████████ expose a hidden B2B distributor directo | Missing Authentication for Critical Function | High | — | 16 |
 | 59 | [3286945](../../reports/3286945.md) | CVE‑2025‑4123 — Grafana Open Redirect → Stored XSS → SSRF (Full Read) at ██████ | Open Redirect | High | — | 15 |
 | 60 | [3836021](../../reports/3836021.md) | Missing FILE-privilege enforcement in CONNECT file UDFs allows server-side file read and w | Improper Access Control - Generic | High | — | 14 |
-| 61 | [4130845](../../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuck | Improper Access Control - Generic | High | — | 12 |
+| 61 | [4130845](../../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuck | Improper Access Control - Generic | High | — | 13 |
 | 62 | [3765476](../../reports/3765476.md) | Unauthenticated File Upload with CORS Wildcard and No Rate Limiting on ████████ and ██████ | Missing Authentication for Critical Function | High | — | 9 |
 | 63 | [4030333](../../reports/4030333.md) | CVE-2026-92392: HTTP/2 upload Use-After-Free | Use After Free | High | — | 9 |
 | 64 | [3781785](../../reports/3781785.md) | Reflected HTML Injection in ████████ Login Page via infotext/signintext Parameters | Improper Input Validation | High | — | 8 |
