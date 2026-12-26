@@ -26,10 +26,10 @@
 | 20 | [3460138](../../reports/3460138.md) | Open Email Relay on WordPress Gutenberg Plugin via formAction parameter leads to phishing  | — | — | — | 24 |
 | 21 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | Improper Access Control - Generic | Medium | — | 23 |
 | 22 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | Improper Access Control - Generic | Low | — | 22 |
-| 23 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | Improper Access Control - Generic | Low | — | 21 |
-| 24 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 21 |
-| 25 | [3878399](../../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name into active HTML | Cross-site Scripting (XSS) - DOM | Medium | — | 20 |
-| 26 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 19 |
+| 23 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 22 |
+| 24 | [3913508](../../reports/3913508.md) | WordPress core-updater extracted-installer race: full pre-authentication-to-RCE PoC | Improper Access Control - Generic | Low | — | 21 |
+| 25 | [4127368](../../reports/4127368.md) | CampTix partial refunds (#2185) can be raced: parallel refund requests for one ticket refu | Business Logic Errors | Low | — | 21 |
+| 26 | [3878399](../../reports/3878399.md) | Large-site Quick Edit reparses a Contributor display name into active HTML | Cross-site Scripting (XSS) - DOM | Medium | — | 20 |
 | 27 | [4118800](../../reports/4118800.md) | CampTix "require login" bypass on WordCamp sites: anonymous visitors can complete ticket c | Improper Authentication - Generic | Medium | — | 18 |
 
 ---
