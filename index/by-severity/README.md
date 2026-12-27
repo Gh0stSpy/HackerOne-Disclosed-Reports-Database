@@ -4,6 +4,6 @@
 |:--|--:|--:|
 | [Medium](medium.md) | 199 | $12,176 |
 | [Low](low.md) | 90 | $2,537 |
-| [High](high.md) | 70 | $25,024 |
+| [High](high.md) | 71 | $25,024 |
 | [Unrated](unrated.md) | 64 | $12,600 |
 | [Critical](critical.md) | 26 | $12,000 |

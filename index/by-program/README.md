@@ -15,8 +15,8 @@
 | [HackerOne](hackerone.md) | 6 | $19,700 |
 | [Mozilla](mozilla.md) | 6 | $14,500 |
 | [PortSwigger Web Security](portswigger-web-security.md) | 6 | $7,400 |
+| [DuckDuckGo](duckduckgo.md) | 6 | $500 |
 | [Discourse](discourse.md) | 5 | $1,024 |
-| [DuckDuckGo](duckduckgo.md) | 5 | $500 |
 | [Rocket.Chat](rocket-chat.md) | 5 | — |
 | [Ruby on Rails](ruby-on-rails.md) | 5 | — |
 | [Node.js](node-js.md) | 5 | — |
