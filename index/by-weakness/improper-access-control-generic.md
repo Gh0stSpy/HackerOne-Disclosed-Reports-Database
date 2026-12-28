@@ -35,7 +35,7 @@
 | 29 | [3938927](../../reports/3938927.md) | An organization admin can create an attacker-controlled organization owner via the gem tra | RubyGems | High | — | 29 |
 | 30 | [3576972](../../reports/3576972.md) | Theme Access passwords could read staff-member PII through the Admin API | Shopify | Low | — | 27 |
 | 31 | [3801107](../../reports/3801107.md) | Unauthenticated disclosure of private and hidden forum content in bbPress via the WordPres | WordPress | Critical | — | 25 |
-| 32 | [4130845](../../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuck | DuckDuckGo | High | — | 24 |
+| 32 | [4130845](../../reports/4130845.md) | One-Click Privacy Pro Account Takeover via Pending-Navigation Bridge Confusion in DuckDuck | DuckDuckGo | High | — | 25 |
 | 33 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Weblate | Low | — | 24 |
 | 34 | [3892948](../../reports/3892948.md) | Broken access control: any member can self-assign arbitrary BuddyPress member types via th | WordPress | Medium | — | 23 |
 | 35 | [3934220](../../reports/3934220.md) | Unauthenticated disclosure of any member's Notifications and pending Friendship Requests v | WordPress | Low | — | 23 |
