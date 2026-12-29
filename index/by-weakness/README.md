@@ -22,11 +22,11 @@
 | [Authentication Bypass by Primary Weakness](authentication-bypass-by-primary-weakness.md) | 6 | — |
 | [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 5 | $3,100 |
 | [Improper Input Validation](improper-input-validation.md) | 5 | $500 |
+| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 5 | $450 |
 | [Cross-site Scripting (XSS) - DOM](cross-site-scripting-xss-dom.md) | 5 | — |
 | [Open Redirect](open-redirect.md) | 5 | — |
 | [Buffer Over-read](buffer-over-read.md) | 5 | — |
 | [Privacy Violation](privacy-violation.md) | 4 | $250 |
-| [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 4 | $450 |
 | [Privilege Escalation](privilege-escalation.md) | 4 | — |
 | [Violation of Secure Design Principles](violation-of-secure-design-principles.md) | 4 | — |
 | [Missing Required Cryptographic Step](missing-required-cryptographic-step.md) | 3 | — |
@@ -77,6 +77,7 @@
 | [Unverified Password Change](unverified-password-change.md) | 1 | — |
 | [Classic Buffer Overflow](classic-buffer-overflow.md) | 1 | — |
 | [Use of Externally-Controlled Format String](use-of-externally-controlled-format-string.md) | 1 | — |
+| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Improper Privilege Management](improper-privilege-management.md) | 1 | — |
 | [Incorrect Calculation of Buffer Size](incorrect-calculation-of-buffer-size.md) | 1 | — |
 | [Cleartext Storage of Sensitive Information](cleartext-storage-of-sensitive-information.md) | 1 | — |

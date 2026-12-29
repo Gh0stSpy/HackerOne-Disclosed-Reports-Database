@@ -37,6 +37,7 @@
 | [RubyGems](rubygems.md) | 2 | — |
 | [Myndr](myndr.md) | 2 | — |
 | [Solidus](solidus.md) | 2 | — |
+| [OpenMage](openmage.md) | 2 | — |
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
 | [MetaMask](metamask.md) | 1 | $350 |
