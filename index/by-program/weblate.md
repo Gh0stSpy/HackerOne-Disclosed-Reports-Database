@@ -6,7 +6,7 @@
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3869124](../../reports/3869124.md) | **Unauthenticated IDOR allows modification of payment customer billing information** | Insecure Direct Object Reference (IDOR) | High | — | 73 |
 | 2 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
-| 3 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 48 |
+| 3 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 49 |
 | 4 | [3887969](../../reports/3887969.md) | SSRF via URL Parser Differential in `normalize_request_url` (wlc) | Server-Side Request Forgery (SSRF) | High | — | 43 |
 | 5 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Improper Access Control - Generic | Medium | — | 41 |
 | 6 | [4059744](../../reports/4059744.md) | Anonymous API Rate Limit Bypass via X-Forwarded-For | Uncontrolled Resource Consumption | Medium | — | 35 |
@@ -15,7 +15,7 @@
 | 9 | [3898281](../../reports/3898281.md) | Unauthenticated ?q= search query causes exponential pyparsing backtracking under a process | Uncontrolled Resource Consumption | High | — | 33 |
 | 10 | [4094236](../../reports/4094236.md) | Billion laughs entity expansion in Qt .ts discovery: a crafted ~950 KB file forces ~55 MB  | XML Entity Expansion | Medium | — | 29 |
 | 11 | [3825141](../../reports/3825141.md) | API token sent to URL dictated by an untrusted project .weblate file | Information Disclosure | Medium | — | 27 |
-| 12 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Improper Access Control - Generic | Low | — | 25 |
+| 12 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Improper Access Control - Generic | Low | — | 27 |
 | 13 | [4028616](../../reports/4028616.md) | Memory exhaustion (DoS) via unbounded file read in `EncodingDiscovery.detect_encoding()` | Uncontrolled Resource Consumption | Medium | — | 24 |
 | 14 | [4037976](../../reports/4037976.md) | Incomplete VCS metadata exclusion: `.svn` / `.bzr` bypass CVE-2026-61792 due to missing `V | Path Traversal | Medium | — | 24 |
 | 15 | [4117330](../../reports/4117330.md) | Anonymous Translation Suggestion IP Address Exposure Through Change API | Information Disclosure | Low | — | 24 |

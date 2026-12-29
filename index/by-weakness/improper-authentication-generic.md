@@ -10,7 +10,7 @@
 | 4 | [3620006](../../reports/3620006.md) | Wallet RPC Restricted-Mode Policy Bypass | Monero | High | — | 54 |
 | 5 | [3955956](../../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker red | Basecamp | High | — | 50 |
 | 6 | [3693295](../../reports/3693295.md) | iOS Brave Playlist "Open in Private Tab" bypasses FaceID requirement for Private Tabs | Brave Software | Medium | — | 48 |
-| 7 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Discourse | Critical | — | 42 |
+| 7 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Discourse | Critical | — | 44 |
 | 8 | [3601469](../../reports/3601469.md) | Restricted RPC Policy Bypass on ZMQ JSON-RPC Allows Unauthenticated Remote Admin Actions | Monero | High | — | 40 |
 | 9 | [4043537](../../reports/4043537.md) | CampTix [camptix_private]: the view token is derived from the requester's own IP, so namin | WordPress | Medium | — | 40 |
 | 10 | [3979217](../../reports/3979217.md) | Cross-account webhook takeover: PUT and DELETE on /<account>/webhooks/<id>.json reach anot | Basecamp | High | — | 36 |
