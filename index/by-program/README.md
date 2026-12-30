@@ -10,7 +10,7 @@
 | [WordPress](wordpress.md) | 27 | — |
 | [Monero](monero.md) | 26 | — |
 | [Weblate](weblate.md) | 24 | — |
-| [AWS VDP](aws-vdp.md) | 19 | — |
+| [AWS VDP](aws-vdp.md) | 20 | — |
 | [Basecamp](basecamp.md) | 15 | $437 |
 | [HackerOne](hackerone.md) | 6 | $19,700 |
 | [Mozilla](mozilla.md) | 6 | $14,500 |
@@ -36,8 +36,8 @@
 | [Brave Software](brave-software.md) | 2 | — |
 | [RubyGems](rubygems.md) | 2 | — |
 | [Myndr](myndr.md) | 2 | — |
-| [Solidus](solidus.md) | 2 | — |
 | [OpenMage](openmage.md) | 2 | — |
+| [Solidus](solidus.md) | 2 | — |
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
 | [MetaMask](metamask.md) | 1 | $350 |

@@ -17,7 +17,7 @@
 | [Code Injection](code-injection.md) | 8 | $21,000 |
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |
-| [OS Command Injection](os-command-injection.md) | 6 | — |
+| [OS Command Injection](os-command-injection.md) | 7 | — |
 | [Stack Overflow](stack-overflow.md) | 6 | — |
 | [Authentication Bypass by Primary Weakness](authentication-bypass-by-primary-weakness.md) | 6 | — |
 | [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 5 | $3,100 |
@@ -57,8 +57,8 @@
 | [Inclusion of Functionality from Untrusted Control Sphere](inclusion-of-functionality-from-untrusted-control-sphere.md) | 1 | — |
 | [Insecure Default Initialization of Resource](insecure-default-initialization-of-resource.md) | 1 | — |
 | [NULL Pointer Dereference](null-pointer-dereference.md) | 1 | — |
-| [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
 | [Use of Hard-coded Cryptographic Key](use-of-hard-coded-cryptographic-key.md) | 1 | — |
+| [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
 | [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
 | [LLM09:2025 Misinformation](llm09-2025-misinformation.md) | 1 | — |
@@ -67,13 +67,13 @@
 | [Integer Overflow](integer-overflow.md) | 1 | — |
 | [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
+| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |
 | [XSS Targeting HTML Attributes](xss-targeting-html-attributes.md) | 1 | — |
 | [Buffer Under-read](buffer-under-read.md) | 1 | — |
 | [Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')](improper-neutralization-of-directives-in-dynamically-evaluated-code-eval-injection.md) | 1 | — |
 | [Integer Underflow](integer-underflow.md) | 1 | — |
 | [Information Exposure Through an Error Message](information-exposure-through-an-error-message.md) | 1 | — |
-| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Use of Hard-coded Credentials](use-of-hard-coded-credentials.md) | 1 | — |
 | [Unverified Password Change](unverified-password-change.md) | 1 | — |
 | [Classic Buffer Overflow](classic-buffer-overflow.md) | 1 | — |
