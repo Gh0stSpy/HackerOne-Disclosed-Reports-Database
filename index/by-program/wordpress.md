@@ -8,14 +8,14 @@
 | 2 | [3893632](../../reports/3893632.md) | Unauthenticated disclosure of draft/private/pending post titles & IDs via Secure Custom Fi | Improper Access Control - Generic | Medium | — | 51 |
 | 3 | [3931777](../../reports/3931777.md) | Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/< | Path Traversal | Critical | — | 48 |
 | 4 | [3942522](../../reports/3942522.md) | wordpress.org Rosetta: invite stores unvalidated role — Editor can assign site Administrat | Improper Access Control - Generic | High | — | 47 |
-| 5 | [4029867](../../reports/4029867.md) | WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre | Improper Access Control - Generic | Medium | — | 42 |
-| 6 | [4145445](../../reports/4145445.md) | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters  | — | High | — | 41 |
-| 7 | [4043537](../../reports/4043537.md) | CampTix [camptix_private]: the view token is derived from the requester's own IP, so namin | Improper Authentication - Generic | Medium | — | 40 |
-| 8 | [3863343](../../reports/3863343.md) | DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attac | Cross-site Scripting (XSS) - DOM | Low | — | 38 |
-| 9 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 38 |
+| 5 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 43 |
+| 6 | [4029867](../../reports/4029867.md) | WordCamp Meta gpre: password-protected event RSVP list readable without password via /gpre | Improper Access Control - Generic | Medium | — | 42 |
+| 7 | [4145445](../../reports/4145445.md) | Unauthenticated disclosure of trashed/draft post content via o2 read API suppress_filters  | — | High | — | 41 |
+| 8 | [4043537](../../reports/4043537.md) | CampTix [camptix_private]: the view token is derived from the requester's own IP, so namin | Improper Authentication - Generic | Medium | — | 40 |
+| 9 | [3863343](../../reports/3863343.md) | DOM-based XSS in playground.wordpress.net (/scope:*/wp-includes/empty.html) lets any attac | Cross-site Scripting (XSS) - DOM | Low | — | 38 |
 | 10 | [3923967](../../reports/3923967.md) | WordPress 7.1 Media Processing Race Enables Persistent PHP File Write and Author-to-RCE | Code Injection | High | — | 37 |
 | 11 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | Improper Access Control - Generic | High | — | 36 |
-| 12 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 34 |
+| 12 | [3909875](../../reports/3909875.md) | API Key Masking | Insufficiently Protected Credentials | Medium | — | 35 |
 | 13 | [4203838](../../reports/4203838.md) | Unauthenticated Stored XSS via SVG Thumbnail Proxy on api.openverse.org | Cross-site Scripting (XSS) - Stored | High | — | 34 |
 | 14 | [3933198](../../reports/3933198.md) | wordpress.org/openverse/: unauthenticated open redirect — `str_replace()`'s 4th arg is a c | Open Redirect | Medium | — | 33 |
 | 15 | [3941626](../../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order | Improper Access Control - Generic | High | — | 33 |

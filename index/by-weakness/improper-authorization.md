@@ -4,7 +4,7 @@
 
 | # | Report | Title | Program | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | OpenMage | High | — | 11 |
+| 1 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | OpenMage | High | — | 14 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
