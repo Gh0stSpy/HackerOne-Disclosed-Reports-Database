@@ -55,9 +55,9 @@
 | [Improper Null Termination](improper-null-termination.md) | 1 | — |
 | [Incorrect Default Permissions](incorrect-default-permissions.md) | 1 | — |
 | [Inclusion of Functionality from Untrusted Control Sphere](inclusion-of-functionality-from-untrusted-control-sphere.md) | 1 | — |
+| [Use of Hard-coded Cryptographic Key](use-of-hard-coded-cryptographic-key.md) | 1 | — |
 | [Insecure Default Initialization of Resource](insecure-default-initialization-of-resource.md) | 1 | — |
 | [NULL Pointer Dereference](null-pointer-dereference.md) | 1 | — |
-| [Use of Hard-coded Cryptographic Key](use-of-hard-coded-cryptographic-key.md) | 1 | — |
 | [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
 | [ASI04: Agentic Supply Chain Vulnerabilities](asi04-agentic-supply-chain-vulnerabilities.md) | 1 | — |
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
@@ -65,9 +65,9 @@
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
 | [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |
+| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
-| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |
 | [XSS Targeting HTML Attributes](xss-targeting-html-attributes.md) | 1 | — |
 | [Buffer Under-read](buffer-under-read.md) | 1 | — |
