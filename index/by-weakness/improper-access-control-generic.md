@@ -30,9 +30,9 @@
 | 24 | [4032763](../../reports/4032763.md) | Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta ( | WordPress | High | — | 36 |
 | 25 | [3876430](../../reports/3876430.md) | MariaDB GRANT PROXY permits unauthorized authentication changes and administrator account  | MariaDB | High | — | 35 |
 | 26 | [3941626](../../reports/3941626.md) | Instamojo CampTix: fail-open MAC + webhook Credit without binding payment to order | WordPress | High | — | 33 |
-| 27 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 32 |
-| 28 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
-| 29 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Weblate | Low | — | 31 |
+| 27 | [4157556](../../reports/4157556.md) | Blocked user can still create components in the project they were blocked from (POST /crea | Weblate | Low | — | 33 |
+| 28 | [4084896](../../reports/4084896.md) | user_saml: the WebDAV entry point primes an environment-variable SSO session without the g | Nextcloud | Medium | — | 32 |
+| 29 | [3770482](../../reports/3770482.md) | files_lock: a write-share collaborator can place a TYPE_TOKEN lock that permanently denies | Nextcloud | Medium | — | 31 |
 | 30 | [3871816](../../reports/3871816.md) | Unauthenticated private CSV export of Meetup organizer PII via broken authz check in WordC | WordPress | High | — | 30 |
 | 31 | [3938927](../../reports/3938927.md) | An organization admin can create an attacker-controlled organization owner via the gem tra | RubyGems | High | — | 29 |
 | 32 | [3576972](../../reports/3576972.md) | Theme Access passwords could read staff-member PII through the Admin API | Shopify | Low | — | 27 |

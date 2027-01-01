@@ -21,7 +21,7 @@
 | 15 | [3634400](../../reports/3634400.md) | SSRF Filter Bypass via Unblocked NAT64 Local-Use IPv6 Prefix (64:ff9b:1::/48) | Server-Side Request Forgery (SSRF) | High | — | 65 |
 | 16 | [4152553](../../reports/4152553.md) | Unauthenticated Disclosure of Private, Draft, and Password-Protected Post Content via Core | Information Disclosure | High | — | 56 |
 | 17 | [3620006](../../reports/3620006.md) | Wallet RPC Restricted-Mode Policy Bypass | Improper Authentication - Generic | High | — | 54 |
-| 18 | [3639538](../../reports/3639538.md) | PII and Session Key Exfiltration via Bridge Hijack in duckduckgo-privacy-extension | Client-Side Enforcement of Server-Side Security | High | — | 50 |
+| 18 | [3639538](../../reports/3639538.md) | PII and Session Key Exfiltration via Bridge Hijack in duckduckgo-privacy-extension | Client-Side Enforcement of Server-Side Security | High | — | 53 |
 | 19 | [3943339](../../reports/3943339.md) | One-click cross-account JavaScript execution steals a victim write token through Turbo pag | Cross-site Scripting (XSS) - Reflected | High | — | 50 |
 | 20 | [3955956](../../reports/3955956.md) | launchpad.37signals.com OAuth AS issues victim-bound credential to unverified attacker red | Improper Authentication - Generic | High | — | 50 |
 | 21 | [3558713](../../reports/3558713.md) | Command Injection via Unsanitized Bundling Options in `aws-cdk-lib/aws-lambda-nodejs` | OS Command Injection | High | — | 48 |
@@ -60,8 +60,8 @@
 | 54 | [3897236](../../reports/3897236.md) | RCE in AWS Amplify CLI via Prototype Chain Traversal in amplify-velocity-template | Code Injection | High | — | 25 |
 | 55 | [3633123](../../reports/3633123.md) | Incomplete Input Sanitization in CodeInterpreter install_packages Allows Command Injection | OS Command Injection | High | — | 24 |
 | 56 | [3828431](../../reports/3828431.md) | PII Exposure of Credit Applications and Social Security Numbers equifax-6070.my.salesforce | Improper Authentication - Generic | High | — | 24 |
-| 57 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | Improper Authorization | High | — | 23 |
-| 58 | [4180229](../../reports/4180229.md) | Customer API leaks password-reset tokens to read-only API roles, enabling customer account | Insufficiently Protected Credentials | High | — | 20 |
+| 57 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | Improper Authorization | High | — | 24 |
+| 58 | [4180229](../../reports/4180229.md) | Customer API leaks password-reset tokens to read-only API roles, enabling customer account | Insufficiently Protected Credentials | High | — | 23 |
 | 59 | [3908943](../../reports/3908943.md) | DROP PACKAGE leaves PACKAGE BODY grant in mysql.procs_priv causing privilege escalation | Improper Access Control - Generic | High | — | 19 |
 | 60 | [4038342](../../reports/4038342.md) | dns.resolve truncates names containing NUL char | Improper Access Control - Generic | High | — | 19 |
 | 61 | [3324823](../../reports/3324823.md) | Account Takeover via Unverified Email Change and Improper Session Handling | Violation of Secure Design Principles | High | — | 16 |

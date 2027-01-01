@@ -18,13 +18,13 @@
 | [Path Traversal](path-traversal.md) | 8 | $6,000 |
 | [Out-of-bounds Read](out-of-bounds-read.md) | 8 | — |
 | [OS Command Injection](os-command-injection.md) | 7 | — |
+| [Open Redirect](open-redirect.md) | 6 | — |
 | [Stack Overflow](stack-overflow.md) | 6 | — |
 | [Authentication Bypass by Primary Weakness](authentication-bypass-by-primary-weakness.md) | 6 | — |
 | [Missing Authentication for Critical Function](missing-authentication-for-critical-function.md) | 5 | $3,100 |
 | [Improper Input Validation](improper-input-validation.md) | 5 | $500 |
 | [Insufficiently Protected Credentials](insufficiently-protected-credentials.md) | 5 | $450 |
 | [Cross-site Scripting (XSS) - DOM](cross-site-scripting-xss-dom.md) | 5 | — |
-| [Open Redirect](open-redirect.md) | 5 | — |
 | [Buffer Over-read](buffer-over-read.md) | 5 | — |
 | [Privacy Violation](privacy-violation.md) | 4 | $250 |
 | [Privilege Escalation](privilege-escalation.md) | 4 | — |
