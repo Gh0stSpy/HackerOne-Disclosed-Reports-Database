@@ -29,6 +29,7 @@
 | [Privacy Violation](privacy-violation.md) | 4 | $250 |
 | [Privilege Escalation](privilege-escalation.md) | 4 | — |
 | [Violation of Secure Design Principles](violation-of-secure-design-principles.md) | 4 | — |
+| [Incorrect Authorization](incorrect-authorization.md) | 3 | $250 |
 | [Missing Required Cryptographic Step](missing-required-cryptographic-step.md) | 3 | — |
 | [HTTP Request Smuggling](http-request-smuggling.md) | 3 | — |
 | [Resource Injection](resource-injection.md) | 3 | — |
@@ -39,7 +40,6 @@
 | [Client-Side Enforcement of Server-Side Security](client-side-enforcement-of-server-side-security.md) | 2 | — |
 | [Insufficient Logging](insufficient-logging.md) | 2 | — |
 | [Incorrect Permission Assignment for Critical Resource](incorrect-permission-assignment-for-critical-resource.md) | 2 | — |
-| [Incorrect Authorization](incorrect-authorization.md) | 2 | — |
 | [CRLF Injection](crlf-injection.md) | 2 | — |
 | [Cross-Site Request Forgery (CSRF)](cross-site-request-forgery-csrf.md) | 2 | — |
 | [Information Exposure Through Debug Information](information-exposure-through-debug-information.md) | 2 | — |
@@ -54,8 +54,8 @@
 | [Uncontrolled Search Path Element](uncontrolled-search-path-element.md) | 1 | — |
 | [Improper Null Termination](improper-null-termination.md) | 1 | — |
 | [Incorrect Default Permissions](incorrect-default-permissions.md) | 1 | — |
-| [Inclusion of Functionality from Untrusted Control Sphere](inclusion-of-functionality-from-untrusted-control-sphere.md) | 1 | — |
 | [Use of Hard-coded Cryptographic Key](use-of-hard-coded-cryptographic-key.md) | 1 | — |
+| [Inclusion of Functionality from Untrusted Control Sphere](inclusion-of-functionality-from-untrusted-control-sphere.md) | 1 | — |
 | [Insecure Default Initialization of Resource](insecure-default-initialization-of-resource.md) | 1 | — |
 | [NULL Pointer Dereference](null-pointer-dereference.md) | 1 | — |
 | [Improper Output Neutralization for Logs](improper-output-neutralization-for-logs.md) | 1 | — |
@@ -63,9 +63,9 @@
 | [XML Entity Expansion](xml-entity-expansion.md) | 1 | — |
 | [LLM09:2025 Misinformation](llm09-2025-misinformation.md) | 1 | — |
 | [Cross-site Scripting (XSS) - Generic](cross-site-scripting-xss-generic.md) | 1 | — |
+| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Remote File Inclusion](remote-file-inclusion.md) | 1 | — |
 | [Integer Overflow](integer-overflow.md) | 1 | — |
-| [Improper Authorization](improper-authorization.md) | 1 | — |
 | [Modification of Assumed-Immutable Data (MAID)](modification-of-assumed-immutable-data-maid.md) | 1 | — |
 | [Path Traversal: '.../...//'](path-traversal.md) | 1 | — |
 | [Authentication Bypass](authentication-bypass.md) | 1 | — |

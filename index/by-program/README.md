@@ -30,6 +30,7 @@
 | [Django](django.md) | 3 | — |
 | [Vercel](vercel.md) | 2 | $1,026 |
 | [pixiv](pixiv.md) | 2 | $700 |
+| [FileZilla](filezilla.md) | 2 | $500 |
 | [Liberapay](liberapay.md) | 2 | $100 |
 | [Omise](omise.md) | 2 | — |
 | [Yelp](yelp.md) | 2 | — |
@@ -41,7 +42,6 @@
 | [Arc](arc.md) | 1 | $10,000 |
 | [Evernote](evernote.md) | 1 | $2,000 |
 | [MetaMask](metamask.md) | 1 | $350 |
-| [FileZilla](filezilla.md) | 1 | $250 |
 | [LinkedIn](linkedin.md) | 1 | — |
 | [Sony](sony.md) | 1 | — |
 | [R3](r3.md) | 1 | — |

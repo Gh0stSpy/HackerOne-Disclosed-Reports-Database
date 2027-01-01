@@ -4,8 +4,8 @@
 
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
-| 1 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | Improper Authorization | High | — | 24 |
-| 2 | [4180229](../../reports/4180229.md) | Customer API leaks password-reset tokens to read-only API roles, enabling customer account | Insufficiently Protected Credentials | High | — | 23 |
+| 1 | [4162087](../../reports/4162087.md) | Widget instance `type` is never validated: a CMS-Widgets-only admin can place any block cl | Improper Authorization | High | — | 27 |
+| 2 | [4180229](../../reports/4180229.md) | Customer API leaks password-reset tokens to read-only API roles, enabling customer account | Insufficiently Protected Credentials | High | — | 25 |
 
 ---
 *Part of the [HackerOne Disclosed Reports Database](../../README.md). Generated, do not edit by hand.*
