@@ -5,7 +5,7 @@
 | # | Report | Title | Weakness | Severity | Bounty | Votes |
 |--:|:--|:--|:--|:--|--:|--:|
 | 1 | [3869124](../../reports/3869124.md) | **Unauthenticated IDOR allows modification of payment customer billing information** | Insecure Direct Object Reference (IDOR) | High | — | 73 |
-| 2 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 54 |
+| 2 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 55 |
 | 3 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
 | 4 | [3887969](../../reports/3887969.md) | SSRF via URL Parser Differential in `normalize_request_url` (wlc) | Server-Side Request Forgery (SSRF) | High | — | 43 |
 | 5 | [4162522](../../reports/4162522.md) | Restricted Component Repository Configuration Disclosed Through Linked Component API | Improper Access Control - Generic | Medium | — | 41 |

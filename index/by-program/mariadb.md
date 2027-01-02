@@ -11,7 +11,7 @@
 | 5 | [3896671](../../reports/3896671.md) | Connector/C Out-of-bounds read in `unpack_fields()` from short metadata field | Out-of-bounds Read | — | — | 31 |
 | 6 | [3678395](../../reports/3678395.md) | Path Traversal in mbstream Extract | Path Traversal | High | — | 29 |
 | 7 | [3849007](../../reports/3849007.md) | MariaDB CLI Utility Issues | SQL Injection | — | — | 27 |
-| 8 | [4084798](../../reports/4084798.md) | Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLA | SQL Injection | Medium | — | 26 |
+| 8 | [4084798](../../reports/4084798.md) | Mariadb Connector Nodejs - SQL injection in Pool.escape() when the session uses NO_BACKSLA | SQL Injection | Medium | — | 27 |
 | 9 | [3766217](../../reports/3766217.md) | libmariadb ( mariadb-connector-c ): stack overflow via server-controlled field->length in  | Stack Overflow | Medium | — | 23 |
 | 10 | [3782405](../../reports/3782405.md) | Stack Buffer-Overflow in MariaDB Charset_collation_map_st::insert_or_replace() | Stack Overflow | — | — | 23 |
 | 11 | [3867363](../../reports/3867363.md) | MariaDB HandlerSocket Improper Request Field-Count Validation Causes Server Crash | Uncontrolled Resource Consumption | Medium | — | 23 |

@@ -12,10 +12,10 @@
 | 6 | [3994056](../../reports/3994056.md) | Full Admin Takeover of R3 Limited's JFrog Artifactory - 292 Users, Corda Enterprise & CBDC | Improper Authentication - Generic | Critical | — | 92 |
 | 7 | [4020767](../../reports/4020767.md) | Unauthenticated API allows reading, writing to and deleting any user's private chat histor | Misconfiguration | Critical | — | 70 |
 | 8 | [3619288](../../reports/3619288.md) | RCE + PAT Exfiltration via pull_request_target in privacy-configuration/auto-respond-pr.ym | — | Critical | — | 66 |
-| 9 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 54 |
-| 10 | [3788482](../../reports/3788482.md) | Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbi | Stack Overflow | Critical | — | 51 |
-| 11 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
-| 12 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 49 |
+| 9 | [4145567](../../reports/4145567.md) | Project backup revision option injection enables remote code execution as the Weblate serv | OS Command Injection | Critical | — | 55 |
+| 10 | [4195623](../../reports/4195623.md) | Secrets API derives root-key wrapping key from a public translated phrase on localized 7.2 | Use of Hard-coded Cryptographic Key | Critical | — | 52 |
+| 11 | [3788482](../../reports/3788482.md) | Stack Buffer Overflow in mariadb-dump quote_name() Allows Malicious Server to Execute Arbi | Stack Overflow | Critical | — | 51 |
+| 12 | [4081135](../../reports/4081135.md) | Privilege escalation via unfiltered role restoration in project backup import | Privilege Escalation | Critical | — | 49 |
 | 13 | [3729501](../../reports/3729501.md) | Pre-authentication Stored XSS in Essity Customer-Service Pipeline via ContactApi (reCAPTCH | Cross-site Scripting (XSS) - Stored | Critical | — | 48 |
 | 14 | [3931777](../../reports/3931777.md) | Author → arbitrary file deletion anywhere on disk (site takeover) via `POST /wp/v2/media/< | Path Traversal | Critical | — | 48 |
 | 15 | [3803830](../../reports/3803830.md) | DNS rebinding in Discourse MCP allows use of server-held Discourse API privileges | Improper Authentication - Generic | Critical | — | 47 |

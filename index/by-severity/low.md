@@ -8,7 +8,7 @@
 | 2 | [3581911](../../reports/3581911.md) | Stored XSS on Trix Editor version latest (2.1.16) - Sanitizer Bypass | Cross-site Scripting (XSS) - Stored | Low | $337 | 89 |
 | 3 | [2380133](../../reports/2380133.md) | Can download files on Android app without permission | Improper Access Control - Generic | Low | $250 | 46 |
 | 4 | [4188849](../../reports/4188849.md) | libfilezilla reuses plaintext HTTP connection for HTTPS, exposing Authorization | — | Low | $250 | 21 |
-| 5 | [4189761](../../reports/4189761.md) | Revoked Unix group membership remains usable by new FileZilla Server FTP sessions | Incorrect Authorization | Low | $250 | 3 |
+| 5 | [4189761](../../reports/4189761.md) | Revoked Unix group membership remains usable by new FileZilla Server FTP sessions | Incorrect Authorization | Low | $250 | 7 |
 | 6 | [4000185](../../reports/4000185.md) | HackerOne Code sends live password-reset tokens to Segment in automatic page events | Insufficiently Protected Credentials | Low | $200 | 115 |
 | 7 | [3625600](../../reports/3625600.md) | Out of scope: Improper Input Validation Order on /api-internal/login via password field le | — | Low | $200 | 91 |
 | 8 | [3556892](../../reports/3556892.md) | HTML Injection in DAST Trial Request Form Confirmation Email – PortSwigger | — | Low | $200 | 90 |
